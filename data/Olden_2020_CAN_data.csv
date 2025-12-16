@@ -1,0 +1,961 @@
+﻿Buyerloc,Final.Sp.Cat,Final.Sp.Cat.Red,Measure Names,Sellerloc,tradeflow,Latitude (generated),Longitude (generated),Measure Values,Distance.Km,Numbids,Price
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Sell.Lon,Newton IA 50208 United States,LineString,42.80986866,-86.46191815,-93.05735,1114.073523,1,150
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Sell.Lat,Newton IA 50208 United States,LineString,42.80986866,-86.46191815,41.70332,1114.073523,1,150
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Number of Records,Newton IA 50208 United States,LineString,42.80986866,-86.46191815,1,1114.073523,1,150
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Buy.Lon,Newton IA 50208 United States,LineString,42.80986866,-86.46191815,-79.66968,1114.073523,1,150
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Buy.Lat,Newton IA 50208 United States,LineString,42.80986866,-86.46191815,43.52584,1114.073523,1,150
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Sell.Lon,Middleburg FL 32068 United States,LineString,36.80232825,-80.861706,-81.86038,1510.54326,1,29.99
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Sell.Lat,Middleburg FL 32068 United States,LineString,36.80232825,-80.861706,30.06885,1510.54326,1,29.99
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Number of Records,Middleburg FL 32068 United States,LineString,36.80232825,-80.861706,1,1510.54326,1,29.99
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Buy.Lon,Middleburg FL 32068 United States,LineString,36.80232825,-80.861706,-79.66968,1510.54326,1,29.99
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Buy.Lat,Middleburg FL 32068 United States,LineString,36.80232825,-80.861706,43.52584,1510.54326,1,29.99
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Sell.Lon,Grayslake IL 60030 United States,LineString,43.01148265,-83.89593998,-88.04175,694.5603116,8,124
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Sell.Lat,Grayslake IL 60030 United States,LineString,43.01148265,-83.89593998,42.34447,694.5603116,8,124
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Number of Records,Grayslake IL 60030 United States,LineString,43.01148265,-83.89593998,1,694.5603116,8,124
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Buy.Lon,Grayslake IL 60030 United States,LineString,43.01148265,-83.89593998,-79.66968,694.5603116,8,124
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Buy.Lat,Grayslake IL 60030 United States,LineString,43.01148265,-83.89593998,43.52584,694.5603116,8,124
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Sell.Lon,Big Rapids MI 49307 United States,LineString,43.64880625,-82.57250373,-85.48366,937.7868148,2,192
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Sell.Lat,Big Rapids MI 49307 United States,LineString,43.64880625,-82.57250373,43.69808,937.7868148,2,192
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Number of Records,Big Rapids MI 49307 United States,LineString,43.64880625,-82.57250373,2,937.7868148,2,192
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Buy.Lon,Big Rapids MI 49307 United States,LineString,43.64880625,-82.57250373,-79.66968,937.7868148,2,192
+Mississauga ON L5K 1Z5 Canada,Pleco (Hypostomus plecostomus),Pleco (Hypostomus plecostomus),Buy.Lat,Big Rapids MI 49307 United States,LineString,43.64880625,-82.57250373,43.52584,937.7868148,2,192
+Mississauga ON L5K 1Z5 Canada,Plants,Plants,Sell.Lon,SUNNYSIDE NY 0000 11104 United States,LineString,42.17014528,-76.73185435,-73.92048,566.5686695,1,49.99
+Mississauga ON L5K 1Z5 Canada,Plants,Plants,Sell.Lat,SUNNYSIDE NY 0000 11104 United States,LineString,42.17014528,-76.73185435,40.7427,566.5686695,1,49.99
+Mississauga ON L5K 1Z5 Canada,Plants,Plants,Number of Records,SUNNYSIDE NY 0000 11104 United States,LineString,42.17014528,-76.73185435,1,566.5686695,1,49.99
+Mississauga ON L5K 1Z5 Canada,Plants,Plants,Buy.Lon,SUNNYSIDE NY 0000 11104 United States,LineString,42.17014528,-76.73185435,-79.66968,566.5686695,1,49.99
+Mississauga ON L5K 1Z5 Canada,Plants,Plants,Buy.Lat,SUNNYSIDE NY 0000 11104 United States,LineString,42.17014528,-76.73185435,43.52584,566.5686695,1,49.99
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Sell.Lon,Southeast MI 48302 United States,LineString,47.83399134,-97.39121788,-83.30411,12474.46394,5,27.75
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Sell.Lat,Southeast MI 48302 United States,LineString,47.83399134,-97.39121788,42.58056,12474.46394,5,27.75
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Number of Records,Southeast MI 48302 United States,LineString,47.83399134,-97.39121788,5,12474.46394,5,27.75
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Buy.Lon,Southeast MI 48302 United States,LineString,47.83399134,-97.39121788,-113.9495,12474.46394,5,27.75
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Buy.Lat,Southeast MI 48302 United States,LineString,47.83399134,-97.39121788,51.03383,12474.46394,5,27.75
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Sell.Lon,Queensbury NY 12804 United States,LineString,48.96014721,-92.31140576,-73.72425,3119.42599,1,20
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Sell.Lat,Queensbury NY 12804 United States,LineString,48.96014721,-92.31140576,43.32286,3119.42599,1,20
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Number of Records,Queensbury NY 12804 United States,LineString,48.96014721,-92.31140576,1,3119.42599,1,20
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Buy.Lon,Queensbury NY 12804 United States,LineString,48.96014721,-92.31140576,-113.9495,3119.42599,1,20
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Buy.Lat,Queensbury NY 12804 United States,LineString,48.96014721,-92.31140576,51.03383,3119.42599,1,20
+Mississauga ON L5K 1Z5 Canada,Plants,Plants,Sell.Lon,Parma OH 44129 United States,LineString,42.46184881,-80.71715363,-81.72947,875.7089751,3,75
+Mississauga ON L5K 1Z5 Canada,Plants,Plants,Sell.Lat,Parma OH 44129 United States,LineString,42.46184881,-80.71715363,41.38864,875.7089751,3,75
+Mississauga ON L5K 1Z5 Canada,Plants,Plants,Number of Records,Parma OH 44129 United States,LineString,42.46184881,-80.71715363,3,875.7089751,3,75
+Mississauga ON L5K 1Z5 Canada,Plants,Plants,Buy.Lon,Parma OH 44129 United States,LineString,42.46184881,-80.71715363,-79.66968,875.7089751,3,75
+Mississauga ON L5K 1Z5 Canada,Plants,Plants,Buy.Lat,Parma OH 44129 United States,LineString,42.46184881,-80.71715363,43.52584,875.7089751,3,75
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Sell.Lon,Markham ON L3R4G6 Canada,LineString,48.75738426,-95.43212422,-79.35201,2696.129015,1,3
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Sell.Lat,Markham ON L3R4G6 Canada,LineString,48.75738426,-95.43212422,43.8575,2696.129015,1,3
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Number of Records,Markham ON L3R4G6 Canada,LineString,48.75738426,-95.43212422,1,2696.129015,1,3
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Buy.Lon,Markham ON L3R4G6 Canada,LineString,48.75738426,-95.43212422,-113.9495,2696.129015,1,3
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Buy.Lat,Markham ON L3R4G6 Canada,LineString,48.75738426,-95.43212422,51.03383,2696.129015,1,3
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Sell.Lon,Maple Ridge BC V2W 1C6 Canada,LineString,50.21359497,-118.3003551,-122.4905,640.9818885,1,15
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Sell.Lat,Maple Ridge BC V2W 1C6 Canada,LineString,50.21359497,-118.3003551,49.23671,640.9818885,1,15
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Number of Records,Maple Ridge BC V2W 1C6 Canada,LineString,50.21359497,-118.3003551,1,640.9818885,1,15
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Buy.Lon,Maple Ridge BC V2W 1C6 Canada,LineString,50.21359497,-118.3003551,-113.9495,640.9818885,1,15
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Buy.Lat,Maple Ridge BC V2W 1C6 Canada,LineString,50.21359497,-118.3003551,51.03383,640.9818885,1,15
+Prouxlville QC g0x 2b0 Canada,Plants,Plants,Sell.Lon,Louisville KY 40202 United States,LineString,42.65302865,-79.57600607,-85.75128,1432.052146,1,6.75
+Prouxlville QC g0x 2b0 Canada,Plants,Plants,Sell.Lat,Louisville KY 40202 United States,LineString,42.65302865,-79.57600607,38.25569,1432.052146,1,6.75
+Prouxlville QC g0x 2b0 Canada,Plants,Plants,Number of Records,Louisville KY 40202 United States,LineString,42.65302865,-79.57600607,1,1432.052146,1,6.75
+Prouxlville QC g0x 2b0 Canada,Plants,Plants,Buy.Lon,Louisville KY 40202 United States,LineString,42.65302865,-79.57600607,-72.50506,1432.052146,1,6.75
+Prouxlville QC g0x 2b0 Canada,Plants,Plants,Buy.Lat,Louisville KY 40202 United States,LineString,42.65302865,-79.57600607,46.66985,1432.052146,1,6.75
+Wheatley ON N0P 2P0 Canada,Plants,Plants,Sell.Lon,Johor Bahru 81200 Malaysia,LineString,68.55038541,120.5693056,103.6862,15144.84266,1,3.99
+Wheatley ON N0P 2P0 Canada,Plants,Plants,Sell.Lat,Johor Bahru 81200 Malaysia,LineString,68.55038541,120.5693056,1.503045,15144.84266,1,3.99
+Wheatley ON N0P 2P0 Canada,Plants,Plants,Number of Records,Johor Bahru 81200 Malaysia,LineString,68.55038541,120.5693056,1,15144.84266,1,3.99
+Wheatley ON N0P 2P0 Canada,Plants,Plants,Buy.Lon,Johor Bahru 81200 Malaysia,LineString,68.55038541,120.5693056,-82.46295,15144.84266,1,3.99
+Wheatley ON N0P 2P0 Canada,Plants,Plants,Buy.Lat,Johor Bahru 81200 Malaysia,LineString,68.55038541,120.5693056,42.09506,15144.84266,1,3.99
+Prouxlville QC g0x 2b0 Canada,Plants,Plants,Sell.Lon,Johor Bahru 81200 Malaysia,LineString,67.10640973,95.45167283,103.6862,14661.96996,1,24.99
+Prouxlville QC g0x 2b0 Canada,Plants,Plants,Sell.Lat,Johor Bahru 81200 Malaysia,LineString,67.10640973,95.45167283,1.503045,14661.96996,1,24.99
+Prouxlville QC g0x 2b0 Canada,Plants,Plants,Number of Records,Johor Bahru 81200 Malaysia,LineString,67.10640973,95.45167283,1,14661.96996,1,24.99
+Prouxlville QC g0x 2b0 Canada,Plants,Plants,Buy.Lon,Johor Bahru 81200 Malaysia,LineString,67.10640973,95.45167283,-72.50506,14661.96996,1,24.99
+Prouxlville QC g0x 2b0 Canada,Plants,Plants,Buy.Lat,Johor Bahru 81200 Malaysia,LineString,67.10640973,95.45167283,46.66985,14661.96996,1,24.99
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Sell.Lon,Johor Bahru 81200 Malaysia,LineString,51.83207695,141.1195677,103.6862,13193.36854,1,5.99
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Sell.Lat,Johor Bahru 81200 Malaysia,LineString,51.83207695,141.1195677,1.503045,13193.36854,1,5.99
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Number of Records,Johor Bahru 81200 Malaysia,LineString,51.83207695,141.1195677,1,13193.36854,1,5.99
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Buy.Lon,Johor Bahru 81200 Malaysia,LineString,51.83207695,141.1195677,-113.9495,13193.36854,1,5.99
+Calgary AB T2A 7Y7 Canada,Plants,Plants,Buy.Lat,Johor Bahru 81200 Malaysia,LineString,51.83207695,141.1195677,51.03383,13193.36854,1,5.99
+Prouxlville QC g0x 2b0 Canada,Plants,Plants,Sell.Lon,Calgary AB T2A 7Y7 Canada,LineString,50.73685727,-92.28225595,-113.9495,3033.055401,1,28
+Prouxlville QC g0x 2b0 Canada,Plants,Plants,Sell.Lat,Calgary AB T2A 7Y7 Canada,LineString,50.73685727,-92.28225595,51.03383,3033.055401,1,28
+Prouxlville QC g0x 2b0 Canada,Plants,Plants,Number of Records,Calgary AB T2A 7Y7 Canada,LineString,50.73685727,-92.28225595,1,3033.055401,1,28
+Prouxlville QC g0x 2b0 Canada,Plants,Plants,Buy.Lon,Calgary AB T2A 7Y7 Canada,LineString,50.73685727,-92.28225595,-72.50506,3033.055401,1,28
+Prouxlville QC g0x 2b0 Canada,Plants,Plants,Buy.Lat,Calgary AB T2A 7Y7 Canada,LineString,50.73685727,-92.28225595,46.66985,3033.055401,1,28
+Burlington ON L7T 0A1 Canada,Plants,Plants,Sell.Lon,Calgary AB T2A 7Y7 Canada,LineString,48.44142257,-95.6229553,-113.9495,2691.858562,1,5
+Burlington ON L7T 0A1 Canada,Plants,Plants,Sell.Lat,Calgary AB T2A 7Y7 Canada,LineString,48.44142257,-95.6229553,51.03383,2691.858562,1,5
+Burlington ON L7T 0A1 Canada,Plants,Plants,Number of Records,Calgary AB T2A 7Y7 Canada,LineString,48.44142257,-95.6229553,1,2691.858562,1,5
+Burlington ON L7T 0A1 Canada,Plants,Plants,Buy.Lon,Calgary AB T2A 7Y7 Canada,LineString,48.44142257,-95.6229553,-79.85716,2691.858562,1,5
+Burlington ON L7T 0A1 Canada,Plants,Plants,Buy.Lat,Calgary AB T2A 7Y7 Canada,LineString,48.44142257,-95.6229553,43.30176,2691.858562,1,5
+Owen Sound ON N4K 5M8 Canada,Other,Other,Sell.Lon,Muang Rayong Rayong 21000 Thailand,LineString,73.92127279,107.6029444,101.3658,13658.97737,1,3.99
+Owen Sound ON N4K 5M8 Canada,Other,Other,Sell.Lat,Muang Rayong Rayong 21000 Thailand,LineString,73.92127279,107.6029444,12.67541,13658.97737,1,3.99
+Owen Sound ON N4K 5M8 Canada,Other,Other,Number of Records,Muang Rayong Rayong 21000 Thailand,LineString,73.92127279,107.6029444,1,13658.97737,1,3.99
+Owen Sound ON N4K 5M8 Canada,Other,Other,Buy.Lon,Muang Rayong Rayong 21000 Thailand,LineString,73.92127279,107.6029444,-80.95602,13658.97737,1,3.99
+Owen Sound ON N4K 5M8 Canada,Other,Other,Buy.Lat,Muang Rayong Rayong 21000 Thailand,LineString,73.92127279,107.6029444,44.58506,13658.97737,1,3.99
+Mississauga ON L5K 1Z5 Canada,"Minnows, true (Cyprinidae)","Minnows, true (Cyprinidae)",Sell.Lon,Monongahela PA 15063 United States,LineString,41.86455624,-79.80125317,-79.92616,370.492448,1,30
+Mississauga ON L5K 1Z5 Canada,"Minnows, true (Cyprinidae)","Minnows, true (Cyprinidae)",Sell.Lat,Monongahela PA 15063 United States,LineString,41.86455624,-79.80125317,40.20313,370.492448,1,30
+Mississauga ON L5K 1Z5 Canada,"Minnows, true (Cyprinidae)","Minnows, true (Cyprinidae)",Number of Records,Monongahela PA 15063 United States,LineString,41.86455624,-79.80125317,1,370.492448,1,30
+Mississauga ON L5K 1Z5 Canada,"Minnows, true (Cyprinidae)","Minnows, true (Cyprinidae)",Buy.Lon,Monongahela PA 15063 United States,LineString,41.86455624,-79.80125317,-79.66968,370.492448,1,30
+Mississauga ON L5K 1Z5 Canada,"Minnows, true (Cyprinidae)","Minnows, true (Cyprinidae)",Buy.Lat,Monongahela PA 15063 United States,LineString,41.86455624,-79.80125317,43.52584,370.492448,1,30
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lon,Winter Haven FL 33881 United States,LineString,36.82551758,-77.99636087,-81.7021,2071.499382,5,37
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lat,Winter Haven FL 33881 United States,LineString,36.82551758,-77.99636087,28.06009,2071.499382,5,37
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Number of Records,Winter Haven FL 33881 United States,LineString,36.82551758,-77.99636087,1,2071.499382,5,37
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lon,Winter Haven FL 33881 United States,LineString,36.82551758,-77.99636087,-73.33334,2071.499382,5,37
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lat,Winter Haven FL 33881 United States,LineString,36.82551758,-77.99636087,45.44617,2071.499382,5,37
+Prouxlville QC g0x 2b0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Sell.Lon,Wheatley ON N0P 2P0 Canada,LineString,44.49057063,-77.6791321,-82.46295,3762.809172,4,123
+Prouxlville QC g0x 2b0 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Sell.Lon,Wheatley ON N0P 2P0 Canada,LineString,44.49057063,-77.6791321,-82.46295,1881.404586,8,58.01
+Prouxlville QC g0x 2b0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Sell.Lat,Wheatley ON N0P 2P0 Canada,LineString,44.49057063,-77.6791321,42.09506,3762.809172,4,123
+Prouxlville QC g0x 2b0 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Sell.Lat,Wheatley ON N0P 2P0 Canada,LineString,44.49057063,-77.6791321,42.09506,1881.404586,8,58.01
+Prouxlville QC g0x 2b0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Number of Records,Wheatley ON N0P 2P0 Canada,LineString,44.49057063,-77.6791321,4,3762.809172,4,123
+Prouxlville QC g0x 2b0 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Number of Records,Wheatley ON N0P 2P0 Canada,LineString,44.49057063,-77.6791321,2,1881.404586,8,58.01
+Prouxlville QC g0x 2b0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Buy.Lon,Wheatley ON N0P 2P0 Canada,LineString,44.49057063,-77.6791321,-72.50506,3762.809172,4,123
+Prouxlville QC g0x 2b0 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Buy.Lon,Wheatley ON N0P 2P0 Canada,LineString,44.49057063,-77.6791321,-72.50506,1881.404586,8,58.01
+Prouxlville QC g0x 2b0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Buy.Lat,Wheatley ON N0P 2P0 Canada,LineString,44.49057063,-77.6791321,46.66985,3762.809172,4,123
+Prouxlville QC g0x 2b0 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Buy.Lat,Wheatley ON N0P 2P0 Canada,LineString,44.49057063,-77.6791321,46.66985,1881.404586,8,58.01
+Kelowna BC V1V 3B8 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Sell.Lon,Wheatley ON N0P 2P0 Canada,LineString,47.52690702,-99.5861952,-82.46295,2954.395716,1,16
+Kelowna BC V1V 3B8 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Sell.Lat,Wheatley ON N0P 2P0 Canada,LineString,47.52690702,-99.5861952,42.09506,2954.395716,1,16
+Kelowna BC V1V 3B8 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Number of Records,Wheatley ON N0P 2P0 Canada,LineString,47.52690702,-99.5861952,1,2954.395716,1,16
+Kelowna BC V1V 3B8 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Buy.Lon,Wheatley ON N0P 2P0 Canada,LineString,47.52690702,-99.5861952,-119.433,2954.395716,1,16
+Kelowna BC V1V 3B8 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Buy.Lat,Wheatley ON N0P 2P0 Canada,LineString,47.52690702,-99.5861952,49.946,2954.395716,1,16
+Edmonton Alberta t6h2v6 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Sell.Lon,Wheatley ON N0P 2P0 Canada,LineString,48.84253058,-96.23175724,-82.46295,2616.333924,1,30
+Edmonton Alberta t6h2v6 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Sell.Lat,Wheatley ON N0P 2P0 Canada,LineString,48.84253058,-96.23175724,42.09506,2616.333924,1,30
+Edmonton Alberta t6h2v6 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Number of Records,Wheatley ON N0P 2P0 Canada,LineString,48.84253058,-96.23175724,1,2616.333924,1,30
+Edmonton Alberta t6h2v6 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Buy.Lon,Wheatley ON N0P 2P0 Canada,LineString,48.84253058,-96.23175724,-113.5048,2616.333924,1,30
+Edmonton Alberta t6h2v6 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Buy.Lat,Wheatley ON N0P 2P0 Canada,LineString,48.84253058,-96.23175724,53.50255,2616.333924,1,30
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lon,watertown WI 53098 United States,LineString,44.57963689,-81.17977704,-88.72899,1249.436876,11,66.87
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lat,watertown WI 53098 United States,LineString,44.57963689,-81.17977704,43.19472,1249.436876,11,66.87
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Number of Records,watertown WI 53098 United States,LineString,44.57963689,-81.17977704,1,1249.436876,11,66.87
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lon,watertown WI 53098 United States,LineString,44.57963689,-81.17977704,-73.33334,1249.436876,11,66.87
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lat,watertown WI 53098 United States,LineString,44.57963689,-81.17977704,45.44617,1249.436876,11,66.87
+Mississauga ON L5K 1Z5 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lon,Tamarac FL 33321 United States,LineString,34.86969047,-79.99049504,-80.24977,1927.986537,1,38
+Mississauga ON L5K 1Z5 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lat,Tamarac FL 33321 United States,LineString,34.86969047,-79.99049504,26.21286,1927.986537,1,38
+Mississauga ON L5K 1Z5 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Number of Records,Tamarac FL 33321 United States,LineString,34.86969047,-79.99049504,1,1927.986537,1,38
+Mississauga ON L5K 1Z5 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lon,Tamarac FL 33321 United States,LineString,34.86969047,-79.99049504,-79.66968,1927.986537,1,38
+Mississauga ON L5K 1Z5 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lat,Tamarac FL 33321 United States,LineString,34.86969047,-79.99049504,43.52584,1927.986537,1,38
+Toronto ON M2J1M2 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lon,Seymour TN 37865 United States,LineString,39.84220809,-81.68668299,-83.77402,956.8546879,1,30
+Toronto ON M2J1M2 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lat,Seymour TN 37865 United States,LineString,39.84220809,-81.68668299,35.87256,956.8546879,1,30
+Toronto ON M2J1M2 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Number of Records,Seymour TN 37865 United States,LineString,39.84220809,-81.68668299,1,956.8546879,1,30
+Toronto ON M2J1M2 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lon,Seymour TN 37865 United States,LineString,39.84220809,-81.68668299,-79.34427,956.8546879,1,30
+Toronto ON M2J1M2 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lat,Seymour TN 37865 United States,LineString,39.84220809,-81.68668299,43.76987,956.8546879,1,30
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lon,Santiago del Estero Santiago del Estero 4200 Argentina,LineString,8.858331358,-68.27415742,-64.26417,8203.501166,4,51
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lat,Santiago del Estero Santiago del Estero 4200 Argentina,LineString,8.858331358,-68.27415742,-27.78336,8203.501166,4,51
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Number of Records,Santiago del Estero Santiago del Estero 4200 Argentina,LineString,8.858331358,-68.27415742,1,8203.501166,4,51
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lon,Santiago del Estero Santiago del Estero 4200 Argentina,LineString,8.858331358,-68.27415742,-73.33334,8203.501166,4,51
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lat,Santiago del Estero Santiago del Estero 4200 Argentina,LineString,8.858331358,-68.27415742,45.44617,8203.501166,4,51
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lon,Richmond Hill GA 31324 United States,LineString,38.75930122,-77.69698544,-81.30344,1653.426569,11,71
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lat,Richmond Hill GA 31324 United States,LineString,38.75930122,-77.69698544,31.93827,1653.426569,11,71
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Number of Records,Richmond Hill GA 31324 United States,LineString,38.75930122,-77.69698544,1,1653.426569,11,71
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lon,Richmond Hill GA 31324 United States,LineString,38.75930122,-77.69698544,-73.33334,1653.426569,11,71
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lat,Richmond Hill GA 31324 United States,LineString,38.75930122,-77.69698544,45.44617,1653.426569,11,71
+Mississauga ON L5K 1Z5 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Sell.Lon,Palatine IL 60074 United States,LineString,42.90405252,-83.89287809,-88.02163,4893.027471,35,433.8
+Mississauga ON L5K 1Z5 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Sell.Lat,Palatine IL 60074 United States,LineString,42.90405252,-83.89287809,42.13039,4893.027471,35,433.8
+Mississauga ON L5K 1Z5 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Number of Records,Palatine IL 60074 United States,LineString,42.90405252,-83.89287809,7,4893.027471,35,433.8
+Mississauga ON L5K 1Z5 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Buy.Lon,Palatine IL 60074 United States,LineString,42.90405252,-83.89287809,-79.66968,4893.027471,35,433.8
+Mississauga ON L5K 1Z5 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Buy.Lat,Palatine IL 60074 United States,LineString,42.90405252,-83.89287809,43.52584,4893.027471,35,433.8
+Calgary AB T2A 7Y7 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Sell.Lon,Middleburg FL 32068 United States,LineString,41.64959135,-95.29815715,-81.86038,3530.745308,1,18
+Calgary AB T2A 7Y7 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Sell.Lat,Middleburg FL 32068 United States,LineString,41.64959135,-95.29815715,30.06885,3530.745308,1,18
+Calgary AB T2A 7Y7 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Number of Records,Middleburg FL 32068 United States,LineString,41.64959135,-95.29815715,1,3530.745308,1,18
+Calgary AB T2A 7Y7 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Buy.Lon,Middleburg FL 32068 United States,LineString,41.64959135,-95.29815715,-113.9495,3530.745308,1,18
+Calgary AB T2A 7Y7 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Buy.Lat,Middleburg FL 32068 United States,LineString,41.64959135,-95.29815715,51.03383,3530.745308,1,18
+Mississauga ON L5K 1Z5 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lon,Massapequa Park NY 11762 United States,LineString,42.1452435,-76.48777011,-73.44568,603.5464292,1,55
+Mississauga ON L5K 1Z5 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Sell.Lon,Massapequa Park NY 11762 United States,LineString,42.1452435,-76.48777011,-73.44568,603.5464292,1,75
+Mississauga ON L5K 1Z5 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lat,Massapequa Park NY 11762 United States,LineString,42.1452435,-76.48777011,40.68056,603.5464292,1,55
+Mississauga ON L5K 1Z5 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Sell.Lat,Massapequa Park NY 11762 United States,LineString,42.1452435,-76.48777011,40.68056,603.5464292,1,75
+Mississauga ON L5K 1Z5 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Number of Records,Massapequa Park NY 11762 United States,LineString,42.1452435,-76.48777011,1,603.5464292,1,55
+Mississauga ON L5K 1Z5 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Number of Records,Massapequa Park NY 11762 United States,LineString,42.1452435,-76.48777011,1,603.5464292,1,75
+Mississauga ON L5K 1Z5 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lon,Massapequa Park NY 11762 United States,LineString,42.1452435,-76.48777011,-79.66968,603.5464292,1,55
+Mississauga ON L5K 1Z5 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Buy.Lon,Massapequa Park NY 11762 United States,LineString,42.1452435,-76.48777011,-79.66968,603.5464292,1,75
+Mississauga ON L5K 1Z5 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lat,Massapequa Park NY 11762 United States,LineString,42.1452435,-76.48777011,43.52584,603.5464292,1,55
+Mississauga ON L5K 1Z5 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Buy.Lat,Massapequa Park NY 11762 United States,LineString,42.1452435,-76.48777011,43.52584,603.5464292,1,75
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lon,Kenmore NY 14217 United States,LineString,44.23945533,-76.16002607,-78.87004,1041.623407,29,182
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lat,Kenmore NY 14217 United States,LineString,44.23945533,-76.16002607,42.96589,1041.623407,29,182
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Number of Records,Kenmore NY 14217 United States,LineString,44.23945533,-76.16002607,2,1041.623407,29,182
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lon,Kenmore NY 14217 United States,LineString,44.23945533,-76.16002607,-73.33334,1041.623407,29,182
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lat,Kenmore NY 14217 United States,LineString,44.23945533,-76.16002607,45.44617,1041.623407,29,182
+Burlington ON L7T 0A1 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lon,Kenmore NY 14217 United States,LineString,43.13488568,-79.36224463,-78.87004,88.47729145,10,35.78
+Burlington ON L7T 0A1 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lat,Kenmore NY 14217 United States,LineString,43.13488568,-79.36224463,42.96589,88.47729145,10,35.78
+Burlington ON L7T 0A1 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Number of Records,Kenmore NY 14217 United States,LineString,43.13488568,-79.36224463,1,88.47729145,10,35.78
+Burlington ON L7T 0A1 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lon,Kenmore NY 14217 United States,LineString,43.13488568,-79.36224463,-79.85716,88.47729145,10,35.78
+Burlington ON L7T 0A1 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lat,Kenmore NY 14217 United States,LineString,43.13488568,-79.36224463,43.30176,88.47729145,10,35.78
+Wheatley ON N0P 2P0 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lon,Jackson MS 39216 United States,LineString,37.27761153,-86.559516,-90.15652,1281.412726,10,24
+Wheatley ON N0P 2P0 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lat,Jackson MS 39216 United States,LineString,37.27761153,-86.559516,32.33616,1281.412726,10,24
+Wheatley ON N0P 2P0 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Number of Records,Jackson MS 39216 United States,LineString,37.27761153,-86.559516,1,1281.412726,10,24
+Wheatley ON N0P 2P0 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lon,Jackson MS 39216 United States,LineString,37.27761153,-86.559516,-82.46295,1281.412726,10,24
+Wheatley ON N0P 2P0 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lat,Jackson MS 39216 United States,LineString,37.27761153,-86.559516,42.09506,1281.412726,10,24
+Prouxlville QC g0x 2b0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Sell.Lon,Holstebro Holstebro 7500 Denmark,LineString,58.75258338,-37.13301952,8.630489,10774.45754,3,24
+Prouxlville QC g0x 2b0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Sell.Lat,Holstebro Holstebro 7500 Denmark,LineString,58.75258338,-37.13301952,56.32854,10774.45754,3,24
+Prouxlville QC g0x 2b0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Number of Records,Holstebro Holstebro 7500 Denmark,LineString,58.75258338,-37.13301952,2,10774.45754,3,24
+Prouxlville QC g0x 2b0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Buy.Lon,Holstebro Holstebro 7500 Denmark,LineString,58.75258338,-37.13301952,-72.50506,10774.45754,3,24
+Prouxlville QC g0x 2b0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Buy.Lat,Holstebro Holstebro 7500 Denmark,LineString,58.75258338,-37.13301952,46.66985,10774.45754,3,24
+Burlington ON L7T 0A1 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Sell.Lon,"Hilo, HI 96720 United States",LineString,37.60586761,-123.1029069,-155.0868,7351.414073,1,20
+Burlington ON L7T 0A1 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Sell.Lat,"Hilo, HI 96720 United States",LineString,37.60586761,-123.1029069,19.72411,7351.414073,1,20
+Burlington ON L7T 0A1 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Number of Records,"Hilo, HI 96720 United States",LineString,37.60586761,-123.1029069,1,7351.414073,1,20
+Burlington ON L7T 0A1 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Buy.Lon,"Hilo, HI 96720 United States",LineString,37.60586761,-123.1029069,-79.85716,7351.414073,1,20
+Burlington ON L7T 0A1 Canada,"Livebearers, domesticated (Poeciliidae)",Livebearers,Buy.Lat,"Hilo, HI 96720 United States",LineString,37.60586761,-123.1029069,43.30176,7351.414073,1,20
+Wheatley ON N0P 2P0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Sell.Lon,Glasgow Scotland G53 6QW United Kingdom,LineString,55.77382272,-49.80185709,-4.342017,5586.036838,1,7
+Wheatley ON N0P 2P0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Sell.Lat,Glasgow Scotland G53 6QW United Kingdom,LineString,55.77382272,-49.80185709,55.81726,5586.036838,1,7
+Wheatley ON N0P 2P0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Number of Records,Glasgow Scotland G53 6QW United Kingdom,LineString,55.77382272,-49.80185709,1,5586.036838,1,7
+Wheatley ON N0P 2P0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Buy.Lon,Glasgow Scotland G53 6QW United Kingdom,LineString,55.77382272,-49.80185709,-82.46295,5586.036838,1,7
+Wheatley ON N0P 2P0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Buy.Lat,Glasgow Scotland G53 6QW United Kingdom,LineString,55.77382272,-49.80185709,42.09506,5586.036838,1,7
+Prouxlville QC g0x 2b0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Sell.Lon,Glasgow Scotland G53 6QW United Kingdom,LineString,56.32065377,-42.28066409,-4.342017,13968.64586,3,84
+Prouxlville QC g0x 2b0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Sell.Lat,Glasgow Scotland G53 6QW United Kingdom,LineString,56.32065377,-42.28066409,55.81726,13968.64586,3,84
+Prouxlville QC g0x 2b0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Number of Records,Glasgow Scotland G53 6QW United Kingdom,LineString,56.32065377,-42.28066409,3,13968.64586,3,84
+Prouxlville QC g0x 2b0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Buy.Lon,Glasgow Scotland G53 6QW United Kingdom,LineString,56.32065377,-42.28066409,-72.50506,13968.64586,3,84
+Prouxlville QC g0x 2b0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Buy.Lat,Glasgow Scotland G53 6QW United Kingdom,LineString,56.32065377,-42.28066409,46.66985,13968.64586,3,84
+Mississauga ON L5K 1Z5 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lon,"Foothill Ranch, Ca 92610",LineString,40.17035617,-100.0239576,-117.6664,6896.01797,5,98
+Mississauga ON L5K 1Z5 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lat,"Foothill Ranch, Ca 92610",LineString,40.17035617,-100.0239576,33.68318,6896.01797,5,98
+Mississauga ON L5K 1Z5 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Number of Records,"Foothill Ranch, Ca 92610",LineString,40.17035617,-100.0239576,2,6896.01797,5,98
+Mississauga ON L5K 1Z5 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lon,"Foothill Ranch, Ca 92610",LineString,40.17035617,-100.0239576,-79.66968,6896.01797,5,98
+Mississauga ON L5K 1Z5 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lat,"Foothill Ranch, Ca 92610",LineString,40.17035617,-100.0239576,43.52584,6896.01797,5,98
+Wheatley ON N0P 2P0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Sell.Lon,DeBary FL 32713 United States,LineString,35.48451707,-81.84909231,-81.32894,1475.602142,1,1
+Wheatley ON N0P 2P0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Sell.Lat,DeBary FL 32713 United States,LineString,35.48451707,-81.84909231,28.87134,1475.602142,1,1
+Wheatley ON N0P 2P0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Number of Records,DeBary FL 32713 United States,LineString,35.48451707,-81.84909231,1,1475.602142,1,1
+Wheatley ON N0P 2P0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Buy.Lon,DeBary FL 32713 United States,LineString,35.48451707,-81.84909231,-82.46295,1475.602142,1,1
+Wheatley ON N0P 2P0 Canada,"Livebearers, wild (Poeciliidae)",Livebearers,Buy.Lat,DeBary FL 32713 United States,LineString,35.48451707,-81.84909231,42.09506,1475.602142,1,1
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lon,Brooklyn NY 11229 United States,LineString,43.02289626,-73.6511468,-73.9448,541.8904627,3,6
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Sell.Lat,Brooklyn NY 11229 United States,LineString,43.02289626,-73.6511468,40.59881,541.8904627,3,6
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Number of Records,Brooklyn NY 11229 United States,LineString,43.02289626,-73.6511468,1,541.8904627,3,6
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lon,Brooklyn NY 11229 United States,LineString,43.02289626,-73.6511468,-73.33334,541.8904627,3,6
+carignan QC j3l 4h4 Canada,"Livebearers, Guppy (Poecilia reticulata)",Livebearers,Buy.Lat,Brooklyn NY 11229 United States,LineString,43.02289626,-73.6511468,45.44617,541.8904627,3,6
+Mississauga ON L5K 1Z5 Canada,Labyrinth fish/gouramies (Anabatoidei),Labyrinth fish/gouramies (Anabatoidei),Sell.Lon,Portland OR 97213-1428 United States,LineString,46.59115771,-100.7555174,-122.6198,3374.844497,1,75
+Mississauga ON L5K 1Z5 Canada,Labyrinth fish/gouramies (Anabatoidei),Labyrinth fish/gouramies (Anabatoidei),Sell.Lat,Portland OR 97213-1428 United States,LineString,46.59115771,-100.7555174,45.53702,3374.844497,1,75
+Mississauga ON L5K 1Z5 Canada,Labyrinth fish/gouramies (Anabatoidei),Labyrinth fish/gouramies (Anabatoidei),Number of Records,Portland OR 97213-1428 United States,LineString,46.59115771,-100.7555174,1,3374.844497,1,75
+Mississauga ON L5K 1Z5 Canada,Labyrinth fish/gouramies (Anabatoidei),Labyrinth fish/gouramies (Anabatoidei),Buy.Lon,Portland OR 97213-1428 United States,LineString,46.59115771,-100.7555174,-79.66968,3374.844497,1,75
+Mississauga ON L5K 1Z5 Canada,Labyrinth fish/gouramies (Anabatoidei),Labyrinth fish/gouramies (Anabatoidei),Buy.Lat,Portland OR 97213-1428 United States,LineString,46.59115771,-100.7555174,43.52584,3374.844497,1,75
+Mississauga ON L5K 1Z5 Canada,Labyrinth fish/gouramies (Anabatoidei),Labyrinth fish/gouramies (Anabatoidei),Sell.Lon,Middleburg FL 32068 United States,LineString,36.80232825,-80.861706,-81.86038,1510.54326,1,29.99
+Mississauga ON L5K 1Z5 Canada,Labyrinth fish/gouramies (Anabatoidei),Labyrinth fish/gouramies (Anabatoidei),Sell.Lat,Middleburg FL 32068 United States,LineString,36.80232825,-80.861706,30.06885,1510.54326,1,29.99
+Mississauga ON L5K 1Z5 Canada,Labyrinth fish/gouramies (Anabatoidei),Labyrinth fish/gouramies (Anabatoidei),Number of Records,Middleburg FL 32068 United States,LineString,36.80232825,-80.861706,1,1510.54326,1,29.99
+Mississauga ON L5K 1Z5 Canada,Labyrinth fish/gouramies (Anabatoidei),Labyrinth fish/gouramies (Anabatoidei),Buy.Lon,Middleburg FL 32068 United States,LineString,36.80232825,-80.861706,-79.66968,1510.54326,1,29.99
+Mississauga ON L5K 1Z5 Canada,Labyrinth fish/gouramies (Anabatoidei),Labyrinth fish/gouramies (Anabatoidei),Buy.Lat,Middleburg FL 32068 United States,LineString,36.80232825,-80.861706,43.52584,1510.54326,1,29.99
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,zaandijk N.Holland 1544NB Netherlands,LineString,56.33332368,-36.58067372,4.793225,5346.171253,1,15
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,zaandijk N.Holland 1544NB Netherlands,LineString,56.33332368,-36.58067372,52.47455,5346.171253,1,15
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,zaandijk N.Holland 1544NB Netherlands,LineString,56.33332368,-36.58067372,1,5346.171253,1,15
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,zaandijk N.Holland 1544NB Netherlands,LineString,56.33332368,-36.58067372,-72.50506,5346.171253,1,15
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,zaandijk N.Holland 1544NB Netherlands,LineString,56.33332368,-36.58067372,46.66985,5346.171253,1,15
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,zaandijk N.Holland 1544NB Netherlands,LineString,69.37214339,-60.29026591,4.793225,7487.088988,5,21
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,zaandijk N.Holland 1544NB Netherlands,LineString,69.37214339,-60.29026591,52.47455,7487.088988,5,21
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,zaandijk N.Holland 1544NB Netherlands,LineString,69.37214339,-60.29026591,1,7487.088988,5,21
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,zaandijk N.Holland 1544NB Netherlands,LineString,69.37214339,-60.29026591,-119.433,7487.088988,5,21
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,zaandijk N.Holland 1544NB Netherlands,LineString,69.37214339,-60.29026591,49.946,7487.088988,5,21
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,west allis WI 53219 United States,LineString,47.42131131,-104.4361269,-87.98737,5510.16146,2,40
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,west allis WI 53219 United States,LineString,47.42131131,-104.4361269,42.997,5510.16146,2,40
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,west allis WI 53219 United States,LineString,47.42131131,-104.4361269,2,5510.16146,2,40
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,west allis WI 53219 United States,LineString,47.42131131,-104.4361269,-122.8984,5510.16146,2,40
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,west allis WI 53219 United States,LineString,47.42131131,-104.4361269,49.15859,5510.16146,2,40
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Washington of Twp NJ 07676 United States,LineString,42.13846811,-76.80534392,-74.05939,524.2451698,3,29
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Washington of Twp NJ 07676 United States,LineString,42.13846811,-76.80534392,40.9878,524.2451698,3,29
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Washington of Twp NJ 07676 United States,LineString,42.13846811,-76.80534392,1,524.2451698,3,29
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Washington of Twp NJ 07676 United States,LineString,42.13846811,-76.80534392,-79.64986,524.2451698,3,29
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Washington of Twp NJ 07676 United States,LineString,42.13846811,-76.80534392,43.22129,524.2451698,3,29
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Vresina 74285 Czech Republic,LineString,57.99479904,-34.74955294,18.1257,6972.59307,1,14
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Vresina 74285 Czech Republic,LineString,57.99479904,-34.74955294,49.82418,6972.59307,1,14
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Vresina 74285 Czech Republic,LineString,57.99479904,-34.74955294,1,6972.59307,1,14
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Vresina 74285 Czech Republic,LineString,57.99479904,-34.74955294,-79.64986,6972.59307,1,14
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Vresina 74285 Czech Republic,LineString,57.99479904,-34.74955294,43.22129,6972.59307,1,14
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Vresina 74285 Czech Republic,LineString,71.52508089,-46.32787117,18.1257,7931.400013,1,8
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Vresina 74285 Czech Republic,LineString,71.52508089,-46.32787117,49.82418,7931.400013,1,8
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Vresina 74285 Czech Republic,LineString,71.52508089,-46.32787117,1,7931.400013,1,8
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Vresina 74285 Czech Republic,LineString,71.52508089,-46.32787117,-114.1766,7931.400013,1,8
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Vresina 74285 Czech Republic,LineString,71.52508089,-46.32787117,51.0642,7931.400013,1,8
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,"Taras, Cartago 30104 Costa Rica",LineString,31.31723299,-95.63763376,-83.93549,5349.975014,1,12
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,"Taras, Cartago 30104 Costa Rica",LineString,31.31723299,-95.63763376,9.881286,5349.975014,1,12
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,"Taras, Cartago 30104 Costa Rica",LineString,31.31723299,-95.63763376,1,5349.975014,1,12
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,"Taras, Cartago 30104 Costa Rica",LineString,31.31723299,-95.63763376,-114.1766,5349.975014,1,12
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,"Taras, Cartago 30104 Costa Rica",LineString,31.31723299,-95.63763376,51.0642,5349.975014,1,12
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Surrey CR4 4FD United Kingdom,LineString,67.48957187,-61.29194596,-0.1624337,7382.387981,1,7
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Surrey CR4 4FD United Kingdom,LineString,67.48957187,-61.29194596,51.38116,7382.387981,1,7
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Surrey CR4 4FD United Kingdom,LineString,67.48957187,-61.29194596,1,7382.387981,1,7
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Surrey CR4 4FD United Kingdom,LineString,67.48957187,-61.29194596,-119.433,7382.387981,1,7
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Surrey CR4 4FD United Kingdom,LineString,67.48957187,-61.29194596,49.946,7382.387981,1,7
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Surrey CR4 4FD United Kingdom,LineString,66.37211137,-57.47336498,-0.1624337,7055.078294,1,15
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Surrey CR4 4FD United Kingdom,LineString,66.37211137,-57.47336498,51.38116,7055.078294,1,15
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Surrey CR4 4FD United Kingdom,LineString,66.37211137,-57.47336498,1,7055.078294,1,15
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Surrey CR4 4FD United Kingdom,LineString,66.37211137,-57.47336498,-114.1766,7055.078294,1,15
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Surrey CR4 4FD United Kingdom,LineString,66.37211137,-57.47336498,51.0642,7055.078294,1,15
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Soure 3130-583 Portugal,LineString,48.04631996,-38.59704348,-8.590321,5081.718236,1,10
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Soure 3130-583 Portugal,LineString,48.04631996,-38.59704348,40.05255,5081.718236,1,10
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Soure 3130-583 Portugal,LineString,48.04631996,-38.59704348,1,5081.718236,1,10
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Soure 3130-583 Portugal,LineString,48.04631996,-38.59704348,-72.50506,5081.718236,1,10
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Soure 3130-583 Portugal,LineString,48.04631996,-38.59704348,46.66985,5081.718236,1,10
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,saint astier france 24110 France,LineString,65.33815312,-54.91853334,0.52778,23905.39713,3,55
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,saint astier france 24110 France,LineString,65.33815312,-54.91853334,45.1452,23905.39713,3,55
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,saint astier france 24110 France,LineString,65.33815312,-54.91853334,3,23905.39713,3,55
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,saint astier france 24110 France,LineString,65.33815312,-54.91853334,-119.433,23905.39713,3,55
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,saint astier france 24110 France,LineString,65.33815312,-54.91853334,49.946,23905.39713,3,55
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Redding CA 96001 United States,LineString,45.25503313,-121.0729753,-122.4617,1072.945243,1,20
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Redding CA 96001 United States,LineString,45.25503313,-121.0729753,40.54419,1072.945243,1,20
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Redding CA 96001 United States,LineString,45.25503313,-121.0729753,1,1072.945243,1,20
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Redding CA 96001 United States,LineString,45.25503313,-121.0729753,-119.433,1072.945243,1,20
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Redding CA 96001 United States,LineString,45.25503313,-121.0729753,49.946,1072.945243,1,20
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Recas - Toledo 45211 Spain,LineString,48.53044159,-40.62453489,-3.990394,6068.910722,4,25
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Recas - Toledo 45211 Spain,LineString,48.53044159,-40.62453489,40.05372,6068.910722,4,25
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Recas - Toledo 45211 Spain,LineString,48.53044159,-40.62453489,1,6068.910722,4,25
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Recas - Toledo 45211 Spain,LineString,48.53044159,-40.62453489,-79.66968,6068.910722,4,25
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Recas - Toledo 45211 Spain,LineString,48.53044159,-40.62453489,43.52584,6068.910722,4,25
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Olesa de Montserrat Barcelona 08640 Spain,LineString,50.46347792,-38.10539531,1.891337,12815.65065,2,45
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Olesa de Montserrat Barcelona 08640 Spain,LineString,50.46347792,-38.10539531,41.54517,12815.65065,2,45
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Olesa de Montserrat Barcelona 08640 Spain,LineString,50.46347792,-38.10539531,2,12815.65065,2,45
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Olesa de Montserrat Barcelona 08640 Spain,LineString,50.46347792,-38.10539531,-79.66968,12815.65065,2,45
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Olesa de Montserrat Barcelona 08640 Spain,LineString,50.46347792,-38.10539531,43.52584,12815.65065,2,45
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Novy Jicin; 74257 Czech Republic,LineString,58.03835633,-34.4856596,18.06581,6960.133364,4,19
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Novy Jicin; 74257 Czech Republic,LineString,58.03835633,-34.4856596,49.61902,6960.133364,4,19
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Novy Jicin; 74257 Czech Republic,LineString,58.03835633,-34.4856596,1,6960.133364,4,19
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Novy Jicin; 74257 Czech Republic,LineString,58.03835633,-34.4856596,-79.66968,6960.133364,4,19
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Novy Jicin; 74257 Czech Republic,LineString,58.03835633,-34.4856596,43.52584,6960.133364,4,19
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,New Taipei City 22164 Taiwan,LineString,72.624014,170.6861986,121.4628,12139.57863,1,16
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,New Taipei City 22164 Taiwan,LineString,72.624014,170.6861986,25.01698,12139.57863,1,16
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,New Taipei City 22164 Taiwan,LineString,72.624014,170.6861986,1,12139.57863,1,16
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,New Taipei City 22164 Taiwan,LineString,72.624014,170.6861986,-79.64986,12139.57863,1,16
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,New Taipei City 22164 Taiwan,LineString,72.624014,170.6861986,43.22129,12139.57863,1,16
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Neuenburg / Sdschwarzwald 79395 Germany,LineString,54.72527335,-38.15016228,7.575513,6426.869416,2,26
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Neuenburg / Sdschwarzwald 79395 Germany,LineString,54.72527335,-38.15016228,47.83552,6426.869416,2,26
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Neuenburg / Sdschwarzwald 79395 Germany,LineString,54.72527335,-38.15016228,1,6426.869416,2,26
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Neuenburg / Sdschwarzwald 79395 Germany,LineString,54.72527335,-38.15016228,-79.66968,6426.869416,2,26
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Neuenburg / Sdschwarzwald 79395 Germany,LineString,54.72527335,-38.15016228,43.52584,6426.869416,2,26
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Neuenburg / Sdschwarzwald 79395 Germany,LineString,69.65681104,-56.04099198,7.575513,8236.525406,3,11
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Neuenburg / Sdschwarzwald 79395 Germany,LineString,69.65681104,-56.04099198,47.83552,8236.525406,3,11
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Neuenburg / Sdschwarzwald 79395 Germany,LineString,69.65681104,-56.04099198,1,8236.525406,3,11
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Neuenburg / Sdschwarzwald 79395 Germany,LineString,69.65681104,-56.04099198,-122.8984,8236.525406,3,11
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Neuenburg / Sdschwarzwald 79395 Germany,LineString,69.65681104,-56.04099198,49.15859,8236.525406,3,11
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Myslowice 41-409 Poland,LineString,58.26118103,-28.71411098,19.14713,6334.764114,1,20
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Myslowice 41-409 Poland,LineString,58.26118103,-28.71411098,50.1783,6334.764114,1,20
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Myslowice 41-409 Poland,LineString,58.26118103,-28.71411098,1,6334.764114,1,20
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Myslowice 41-409 Poland,LineString,58.26118103,-28.71411098,-72.50506,6334.764114,1,20
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Myslowice 41-409 Poland,LineString,58.26118103,-28.71411098,46.66985,6334.764114,1,20
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Myslowice 41-409 Poland,LineString,73.50652131,-50.50986974,19.14713,8216.256148,10,26
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Myslowice 41-409 Poland,LineString,73.50652131,-50.50986974,50.1783,8216.256148,10,26
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Myslowice 41-409 Poland,LineString,73.50652131,-50.50986974,1,8216.256148,10,26
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Myslowice 41-409 Poland,LineString,73.50652131,-50.50986974,-119.433,8216.256148,10,26
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Myslowice 41-409 Poland,LineString,73.50652131,-50.50986974,49.946,8216.256148,10,26
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Muang Chanthaburi 22000 Thailand,LineString,54.64429083,144.1460333,102.1404,11868.81823,1,19
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Muang Chanthaburi 22000 Thailand,LineString,54.64429083,144.1460333,12.59585,11868.81823,1,19
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Muang Chanthaburi 22000 Thailand,LineString,54.64429083,144.1460333,1,11868.81823,1,19
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Muang Chanthaburi 22000 Thailand,LineString,54.64429083,144.1460333,-122.8984,11868.81823,1,19
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Muang Chanthaburi 22000 Thailand,LineString,54.64429083,144.1460333,49.15859,11868.81823,1,19
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Muang Chanthaburi 22000 Thailand,LineString,58.96746362,140.5429028,102.1404,24254.04426,2,2
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Muang Chanthaburi 22000 Thailand,LineString,58.96746362,140.5429028,12.59585,24254.04426,2,2
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Muang Chanthaburi 22000 Thailand,LineString,58.96746362,140.5429028,2,24254.04426,2,2
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Muang Chanthaburi 22000 Thailand,LineString,58.96746362,140.5429028,-114.1766,24254.04426,2,2
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Muang Chanthaburi 22000 Thailand,LineString,58.96746362,140.5429028,51.0642,24254.04426,2,2
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Mogielnica 05-640 Poland,LineString,59.44516088,-34.99414007,20.72354,13996.74468,4,34
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Mogielnica 05-640 Poland,LineString,59.44516088,-34.99414007,51.69407,13996.74468,4,34
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Mogielnica 05-640 Poland,LineString,59.44516088,-34.99414007,2,13996.74468,4,34
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Mogielnica 05-640 Poland,LineString,59.44516088,-34.99414007,-79.64986,13996.74468,4,34
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Mogielnica 05-640 Poland,LineString,59.44516088,-34.99414007,43.22129,13996.74468,4,34
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Mogielnica 05-640 Poland,LineString,59.28311848,-28.96691776,20.72354,12656.71369,2,27
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Mogielnica 05-640 Poland,LineString,59.28311848,-28.96691776,51.69407,12656.71369,2,27
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Mogielnica 05-640 Poland,LineString,59.28311848,-28.96691776,2,12656.71369,2,27
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Mogielnica 05-640 Poland,LineString,59.28311848,-28.96691776,-72.50506,12656.71369,2,27
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Mogielnica 05-640 Poland,LineString,59.28311848,-28.96691776,46.66985,12656.71369,2,27
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Mogielnica 05-640 Poland,LineString,74.46037684,-52.3114032,20.72354,40564.44932,11,73
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Mogielnica 05-640 Poland,LineString,74.46037684,-52.3114032,51.69407,40564.44932,11,73
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Mogielnica 05-640 Poland,LineString,74.46037684,-52.3114032,5,40564.44932,11,73
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Mogielnica 05-640 Poland,LineString,74.46037684,-52.3114032,-119.433,40564.44932,11,73
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Mogielnica 05-640 Poland,LineString,74.46037684,-52.3114032,49.946,40564.44932,11,73
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Mogielnica 05-640 Poland,LineString,75.48756599,-55.74619902,20.72354,24879.0427,11,49
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Mogielnica 05-640 Poland,LineString,75.48756599,-55.74619902,51.69407,24879.0427,11,49
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Mogielnica 05-640 Poland,LineString,75.48756599,-55.74619902,3,24879.0427,11,49
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Mogielnica 05-640 Poland,LineString,75.48756599,-55.74619902,-122.8984,24879.0427,11,49
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Mogielnica 05-640 Poland,LineString,75.48756599,-55.74619902,49.15859,24879.0427,11,49
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Litovel Czech republic 78401 Czech Republic,LineString,73.68576672,-53.76323326,17.12497,8387.928201,1,10
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Litovel Czech republic 78401 Czech Republic,LineString,73.68576672,-53.76323326,49.70455,8387.928201,1,10
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Litovel Czech republic 78401 Czech Republic,LineString,73.68576672,-53.76323326,1,8387.928201,1,10
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Litovel Czech republic 78401 Czech Republic,LineString,73.68576672,-53.76323326,-122.8984,8387.928201,1,10
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Litovel Czech republic 78401 Czech Republic,LineString,73.68576672,-53.76323326,49.15859,8387.928201,1,10
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Kobyli 69110 Czech Republic,LineString,73.39330606,-52.65501271,16.89964,25372.45031,15,63
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Kobyli 69110 Czech Republic,LineString,73.39330606,-52.65501271,48.93986,25372.45031,15,63
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Kobyli 69110 Czech Republic,LineString,73.39330606,-52.65501271,3,25372.45031,15,63
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Kobyli 69110 Czech Republic,LineString,73.39330606,-52.65501271,-122.8984,25372.45031,15,63
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Kobyli 69110 Czech Republic,LineString,73.39330606,-52.65501271,49.15859,25372.45031,15,63
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Kelowna BC V1V 3B8 Canada,LineString,50.74617025,-95.17059836,-119.433,6872.473184,5,36
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Kelowna BC V1V 3B8 Canada,LineString,50.74617025,-95.17059836,49.946,6872.473184,5,36
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Kelowna BC V1V 3B8 Canada,LineString,50.74617025,-95.17059836,2,6872.473184,5,36
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Kelowna BC V1V 3B8 Canada,LineString,50.74617025,-95.17059836,-72.50506,6872.473184,5,36
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Kelowna BC V1V 3B8 Canada,LineString,50.74617025,-95.17059836,46.66985,6872.473184,5,36
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Jinan Shandong 250001 China,LineString,79.68016985,179.6358335,116.9952,10953.56215,5,27
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Jinan Shandong 250001 China,LineString,79.68016985,179.6358335,36.65899,10953.56215,5,27
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Jinan Shandong 250001 China,LineString,79.68016985,179.6358335,1,10953.56215,5,27
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Jinan Shandong 250001 China,LineString,79.68016985,179.6358335,-79.66968,10953.56215,5,27
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Jinan Shandong 250001 China,LineString,79.68016985,179.6358335,43.52584,10953.56215,5,27
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Ibaraki Osaka 567-0881 Japan,LineString,55.9674269,179.0950946,135.5682,8072.981473,1,20
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Ibaraki Osaka 567-0881 Japan,LineString,55.9674269,179.0950946,34.82113,8072.981473,1,20
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Ibaraki Osaka 567-0881 Japan,LineString,55.9674269,179.0950946,1,8072.981473,1,20
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Ibaraki Osaka 567-0881 Japan,LineString,55.9674269,179.0950946,-119.433,8072.981473,1,20
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Ibaraki Osaka 567-0881 Japan,LineString,55.9674269,179.0950946,49.946,8072.981473,1,20
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Houston TX 77077 United States,LineString,40.44585457,-105.730898,-95.61951,6013.661244,7,46
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Houston TX 77077 United States,LineString,40.44585457,-105.730898,29.74512,6013.661244,7,46
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Houston TX 77077 United States,LineString,40.44585457,-105.730898,2,6013.661244,7,46
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Houston TX 77077 United States,LineString,40.44585457,-105.730898,-119.433,6013.661244,7,46
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Houston TX 77077 United States,LineString,40.44585457,-105.730898,49.946,6013.661244,7,46
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,GUERET 23000 France,LineString,66.18628196,-55.04751366,1.871452,7936.964832,2,15
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,GUERET 23000 France,LineString,66.18628196,-55.04751366,46.1696,7936.964832,2,15
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,GUERET 23000 France,LineString,66.18628196,-55.04751366,1,7936.964832,2,15
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,GUERET 23000 France,LineString,66.18628196,-55.04751366,-119.433,7936.964832,2,15
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,GUERET 23000 France,LineString,66.18628196,-55.04751366,49.946,7936.964832,2,15
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,greenfield WI 53228 United States,LineString,47.40266061,-104.463186,-88.04609,2752.212283,1,20
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,greenfield WI 53228 United States,LineString,47.40266061,-104.463186,42.96885,2752.212283,1,20
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,greenfield WI 53228 United States,LineString,47.40266061,-104.463186,1,2752.212283,1,20
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,greenfield WI 53228 United States,LineString,47.40266061,-104.463186,-122.8984,2752.212283,1,20
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,greenfield WI 53228 United States,LineString,47.40266061,-104.463186,49.15859,2752.212283,1,20
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Glasgow Scotland G53 6QW United Kingdom,LineString,55.82023155,-47.69380339,-4.342017,10665.65508,2,10
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Glasgow Scotland G53 6QW United Kingdom,LineString,55.82023155,-47.69380339,55.81726,10665.65508,2,10
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Glasgow Scotland G53 6QW United Kingdom,LineString,55.82023155,-47.69380339,2,10665.65508,2,10
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Glasgow Scotland G53 6QW United Kingdom,LineString,55.82023155,-47.69380339,-79.64986,10665.65508,2,10
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Glasgow Scotland G53 6QW United Kingdom,LineString,55.82023155,-47.69380339,43.22129,10665.65508,2,10
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Glasgow Scotland G53 6QW United Kingdom,LineString,56.32065377,-42.28066409,-4.342017,4656.215285,1,10
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Glasgow Scotland G53 6QW United Kingdom,LineString,56.32065377,-42.28066409,55.81726,4656.215285,1,10
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Glasgow Scotland G53 6QW United Kingdom,LineString,56.32065377,-42.28066409,1,4656.215285,1,10
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Glasgow Scotland G53 6QW United Kingdom,LineString,56.32065377,-42.28066409,-72.50506,4656.215285,1,10
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Glasgow Scotland G53 6QW United Kingdom,LineString,56.32065377,-42.28066409,46.66985,4656.215285,1,10
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Elk Grove CA 95758-1141 United States,LineString,43.79279764,-122.1003485,-121.4342,1200.864733,1,20
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Elk Grove CA 95758-1141 United States,LineString,43.79279764,-122.1003485,38.42237,1200.864733,1,20
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Elk Grove CA 95758-1141 United States,LineString,43.79279764,-122.1003485,1,1200.864733,1,20
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Elk Grove CA 95758-1141 United States,LineString,43.79279764,-122.1003485,-122.8984,1200.864733,1,20
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Elk Grove CA 95758-1141 United States,LineString,43.79279764,-122.1003485,49.15859,1200.864733,1,20
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Dupnitsa 2600 Bulgaria,LineString,55.96394629,-27.71345866,23.11244,38982.46841,9,68
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Dupnitsa 2600 Bulgaria,LineString,55.96394629,-27.71345866,42.26133,38982.46841,9,68
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Dupnitsa 2600 Bulgaria,LineString,55.96394629,-27.71345866,5,38982.46841,9,68
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Dupnitsa 2600 Bulgaria,LineString,55.96394629,-27.71345866,-79.64986,38982.46841,9,68
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Dupnitsa 2600 Bulgaria,LineString,55.96394629,-27.71345866,43.22129,38982.46841,9,68
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Dupnitsa 2600 Bulgaria,LineString,56.11027761,-27.54304814,23.11244,38880.13995,7,123
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Dupnitsa 2600 Bulgaria,LineString,56.11027761,-27.54304814,42.26133,38880.13995,7,123
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Dupnitsa 2600 Bulgaria,LineString,56.11027761,-27.54304814,5,38880.13995,7,123
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Dupnitsa 2600 Bulgaria,LineString,56.11027761,-27.54304814,-79.66968,38880.13995,7,123
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Dupnitsa 2600 Bulgaria,LineString,56.11027761,-27.54304814,43.52584,38880.13995,7,123
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Dupnitsa 2600 Bulgaria,LineString,73.78069862,-38.46600731,23.11244,9331.95056,1,15
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Dupnitsa 2600 Bulgaria,LineString,73.78069862,-38.46600731,42.26133,9331.95056,1,15
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Dupnitsa 2600 Bulgaria,LineString,73.78069862,-38.46600731,1,9331.95056,1,15
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Dupnitsa 2600 Bulgaria,LineString,73.78069862,-38.46600731,-122.8984,9331.95056,1,15
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Dupnitsa 2600 Bulgaria,LineString,73.78069862,-38.46600731,49.15859,9331.95056,1,15
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Dunaszeg 9174 Hungary,LineString,57.09992657,-33.52813878,17.54731,7050.354196,1,22
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Dunaszeg 9174 Hungary,LineString,57.09992657,-33.52813878,47.77725,7050.354196,1,22
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Dunaszeg 9174 Hungary,LineString,57.09992657,-33.52813878,1,7050.354196,1,22
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Dunaszeg 9174 Hungary,LineString,57.09992657,-33.52813878,-79.66968,7050.354196,1,22
+Mississauga ON L5K 1Z5 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Dunaszeg 9174 Hungary,LineString,57.09992657,-33.52813878,43.52584,7050.354196,1,22
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Delta BC V4C2V9 Canada,LineString,48.26729014,-100.0464669,-122.8984,3350.127862,6,19
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Delta BC V4C2V9 Canada,LineString,48.26729014,-100.0464669,49.15859,3350.127862,6,19
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Delta BC V4C2V9 Canada,LineString,48.26729014,-100.0464669,1,3350.127862,6,19
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Delta BC V4C2V9 Canada,LineString,48.26729014,-100.0464669,-79.64986,3350.127862,6,19
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Delta BC V4C2V9 Canada,LineString,48.26729014,-100.0464669,43.22129,3350.127862,6,19
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Delta BC V4C2V9 Canada,LineString,50.74290339,-97.05338235,-122.8984,3700.16755,1,9
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Delta BC V4C2V9 Canada,LineString,50.74290339,-97.05338235,49.15859,3700.16755,1,9
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Delta BC V4C2V9 Canada,LineString,50.74290339,-97.05338235,1,3700.16755,1,9
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Delta BC V4C2V9 Canada,LineString,50.74290339,-97.05338235,-72.50506,3700.16755,1,9
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Delta BC V4C2V9 Canada,LineString,50.74290339,-97.05338235,46.66985,3700.16755,1,9
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Delta BC V4C2V9 Canada,LineString,50.19308238,-118.6244438,-122.8984,1314.609398,2,30
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Delta BC V4C2V9 Canada,LineString,50.19308238,-118.6244438,49.15859,1314.609398,2,30
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Delta BC V4C2V9 Canada,LineString,50.19308238,-118.6244438,2,1314.609398,2,30
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Delta BC V4C2V9 Canada,LineString,50.19308238,-118.6244438,-114.1766,1314.609398,2,30
+Calgary AB T3H 3C7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Delta BC V4C2V9 Canada,LineString,50.19308238,-118.6244438,51.0642,1314.609398,2,30
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Delta BC V4C 2V9 Canada,LineString,48.26729014,-100.0464669,-122.8984,16750.63931,5,76
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Delta BC V4C 2V9 Canada,LineString,48.26729014,-100.0464669,49.15859,16750.63931,5,76
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Delta BC V4C 2V9 Canada,LineString,48.26729014,-100.0464669,5,16750.63931,5,76
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Delta BC V4C 2V9 Canada,LineString,48.26729014,-100.0464669,-79.64986,16750.63931,5,76
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Delta BC V4C 2V9 Canada,LineString,48.26729014,-100.0464669,43.22129,16750.63931,5,76
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Delta BC V4C 2V9 Canada,LineString,49.5652304,-121.1796706,-122.8984,265.1432568,1,10
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Delta BC V4C 2V9 Canada,LineString,49.5652304,-121.1796706,49.15859,265.1432568,1,10
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Delta BC V4C 2V9 Canada,LineString,49.5652304,-121.1796706,1,265.1432568,1,10
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Delta BC V4C 2V9 Canada,LineString,49.5652304,-121.1796706,-119.433,265.1432568,1,10
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Delta BC V4C 2V9 Canada,LineString,49.5652304,-121.1796706,49.946,265.1432568,1,10
+Honeymoon Bay BC v0r 1y0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Delta BC V4C 2V9 Canada,LineString,48.95973561,-123.568587,-122.8984,107.3300242,1,15
+Honeymoon Bay BC v0r 1y0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Delta BC V4C 2V9 Canada,LineString,48.95973561,-123.568587,49.15859,107.3300242,1,15
+Honeymoon Bay BC v0r 1y0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Delta BC V4C 2V9 Canada,LineString,48.95973561,-123.568587,1,107.3300242,1,15
+Honeymoon Bay BC v0r 1y0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Delta BC V4C 2V9 Canada,LineString,48.95973561,-123.568587,-124.2334,107.3300242,1,15
+Honeymoon Bay BC v0r 1y0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Delta BC V4C 2V9 Canada,LineString,48.95973561,-123.568587,48.75703,107.3300242,1,15
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,CUGNAUX FRANCE 31270 France,LineString,51.45696563,-34.40473766,1.337282,5593.035289,1,8
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,CUGNAUX FRANCE 31270 France,LineString,51.45696563,-34.40473766,43.54329,5593.035289,1,8
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,CUGNAUX FRANCE 31270 France,LineString,51.45696563,-34.40473766,1,5593.035289,1,8
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,CUGNAUX FRANCE 31270 France,LineString,51.45696563,-34.40473766,-72.50506,5593.035289,1,8
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,CUGNAUX FRANCE 31270 France,LineString,51.45696563,-34.40473766,46.66985,5593.035289,1,8
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Chateaubernard 16100 France,LineString,66.14241206,-58.14778078,-0.314267,8108.047313,2,16
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Chateaubernard 16100 France,LineString,66.14241206,-58.14778078,45.67394,8108.047313,2,16
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Chateaubernard 16100 France,LineString,66.14241206,-58.14778078,1,8108.047313,2,16
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Chateaubernard 16100 France,LineString,66.14241206,-58.14778078,-122.8984,8108.047313,2,16
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Chateaubernard 16100 France,LineString,66.14241206,-58.14778078,49.15859,8108.047313,2,16
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Broby 28060 Sweden,LineString,73.26761277,-62.37394467,14.07484,7461.006134,3,22
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Broby 28060 Sweden,LineString,73.26761277,-62.37394467,56.25357,7461.006134,3,22
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Broby 28060 Sweden,LineString,73.26761277,-62.37394467,1,7461.006134,3,22
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Broby 28060 Sweden,LineString,73.26761277,-62.37394467,-119.433,7461.006134,3,22
+Kelowna BC V1V 3B8 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Broby 28060 Sweden,LineString,73.26761277,-62.37394467,49.946,7461.006134,3,22
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Birzebbuga BBG 1632 Malta,LineString,50.41518823,-29.27535316,14.52475,7685.582577,1,15
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Birzebbuga BBG 1632 Malta,LineString,50.41518823,-29.27535316,35.8136,7685.582577,1,15
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Birzebbuga BBG 1632 Malta,LineString,50.41518823,-29.27535316,1,7685.582577,1,15
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Birzebbuga BBG 1632 Malta,LineString,50.41518823,-29.27535316,-79.64986,7685.582577,1,15
+Stoney creek ON L8E 5E7 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Birzebbuga BBG 1632 Malta,LineString,50.41518823,-29.27535316,43.22129,7685.582577,1,15
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Berlin 12359 Germany,LineString,73.07279995,-59.74790256,13.45197,15998.44236,2,26
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Berlin 12359 Germany,LineString,73.07279995,-59.74790256,52.44805,15998.44236,2,26
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Berlin 12359 Germany,LineString,73.07279995,-59.74790256,2,15998.44236,2,26
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Berlin 12359 Germany,LineString,73.07279995,-59.74790256,-122.8984,15998.44236,2,26
+Delta BC V4C 2V9 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Berlin 12359 Germany,LineString,73.07279995,-59.74790256,49.15859,15998.44236,2,26
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lon,Aventura FL 33160 United States,LineString,36.36189635,-76.83480397,-80.13728,4809.559192,3,30
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Sell.Lat,Aventura FL 33160 United States,LineString,36.36189635,-76.83480397,25.93474,4809.559192,3,30
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Number of Records,Aventura FL 33160 United States,LineString,36.36189635,-76.83480397,2,4809.559192,3,30
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lon,Aventura FL 33160 United States,LineString,36.36189635,-76.83480397,-72.50506,4809.559192,3,30
+Prouxlville QC g0x 2b0 Canada,Killifish Eggs (Cyprinodontidae),Killifish Eggs (Cyprinodontidae),Buy.Lat,Aventura FL 33160 United States,LineString,36.36189635,-76.83480397,46.66985,4809.559192,3,30
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Sell.Lon,youngsville NC 27596 United States,LineString,39.66535887,-79.12934747,-78.47444,1637.289054,2,19
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Sell.Lat,youngsville NC 27596 United States,LineString,39.66535887,-79.12934747,36.02487,1637.289054,2,19
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Number of Records,youngsville NC 27596 United States,LineString,39.66535887,-79.12934747,2,1637.289054,2,19
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Buy.Lon,youngsville NC 27596 United States,LineString,39.66535887,-79.12934747,-79.85716,1637.289054,2,19
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Buy.Lat,youngsville NC 27596 United States,LineString,39.66535887,-79.12934747,43.30176,1637.289054,2,19
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Sell.Lon,West Chester OH 45069 United States,LineString,41.34424441,-82.20113522,-84.40676,582.0252245,1,36
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Sell.Lat,West Chester OH 45069 United States,LineString,41.34424441,-82.20113522,39.34197,582.0252245,1,36
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Number of Records,West Chester OH 45069 United States,LineString,41.34424441,-82.20113522,1,582.0252245,1,36
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Buy.Lon,West Chester OH 45069 United States,LineString,41.34424441,-82.20113522,-79.85716,582.0252245,1,36
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Buy.Lat,West Chester OH 45069 United States,LineString,41.34424441,-82.20113522,43.30176,582.0252245,1,36
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Sell.Lon,Villalba Puerto Rico 00766 Puerto Rico,LineString,30.88032796,-72.28774047,-66.49858,3071.618224,1,40
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Sell.Lat,Villalba Puerto Rico 00766 Puerto Rico,LineString,30.88032796,-72.28774047,18.12176,3071.618224,1,40
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Number of Records,Villalba Puerto Rico 00766 Puerto Rico,LineString,30.88032796,-72.28774047,1,3071.618224,1,40
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Buy.Lon,Villalba Puerto Rico 00766 Puerto Rico,LineString,30.88032796,-72.28774047,-79.85716,3071.618224,1,40
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Buy.Lat,Villalba Puerto Rico 00766 Puerto Rico,LineString,30.88032796,-72.28774047,43.30176,3071.618224,1,40
+Wheatley ON N0P 2P0 Canada,Invertebrates,Invertebrates,Sell.Lon,Scarborough ON M1V 4Y3 Canada,LineString,42.96858264,-80.9059463,-79.30465,321.0441669,1,45.01
+Wheatley ON N0P 2P0 Canada,Invertebrates,Invertebrates,Sell.Lat,Scarborough ON M1V 4Y3 Canada,LineString,42.96858264,-80.9059463,43.8204,321.0441669,1,45.01
+Wheatley ON N0P 2P0 Canada,Invertebrates,Invertebrates,Number of Records,Scarborough ON M1V 4Y3 Canada,LineString,42.96858264,-80.9059463,1,321.0441669,1,45.01
+Wheatley ON N0P 2P0 Canada,Invertebrates,Invertebrates,Buy.Lon,Scarborough ON M1V 4Y3 Canada,LineString,42.96858264,-80.9059463,-82.46295,321.0441669,1,45.01
+Wheatley ON N0P 2P0 Canada,Invertebrates,Invertebrates,Buy.Lat,Scarborough ON M1V 4Y3 Canada,LineString,42.96858264,-80.9059463,42.09506,321.0441669,1,45.01
+Martensville SK s0k2t0 Canada,Invertebrates,Invertebrates,Sell.Lon,Scarborough ON M1V 4Y3 Canada,LineString,48.8690234,-91.832094,-79.30465,2225.399959,1,85.01
+Martensville SK s0k2t0 Canada,Invertebrates,Invertebrates,Sell.Lat,Scarborough ON M1V 4Y3 Canada,LineString,48.8690234,-91.832094,43.8204,2225.399959,1,85.01
+Martensville SK s0k2t0 Canada,Invertebrates,Invertebrates,Number of Records,Scarborough ON M1V 4Y3 Canada,LineString,48.8690234,-91.832094,1,2225.399959,1,85.01
+Martensville SK s0k2t0 Canada,Invertebrates,Invertebrates,Buy.Lon,Scarborough ON M1V 4Y3 Canada,LineString,48.8690234,-91.832094,-106.6578,2225.399959,1,85.01
+Martensville SK s0k2t0 Canada,Invertebrates,Invertebrates,Buy.Lat,Scarborough ON M1V 4Y3 Canada,LineString,48.8690234,-91.832094,52.29312,2225.399959,1,85.01
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Sell.Lon,San Jose CA California 95131 United States,LineString,42.29802588,-101.8421519,-121.8961,7175.927984,2,144.9
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Sell.Lat,San Jose CA California 95131 United States,LineString,42.29802588,-101.8421519,37.3903,7175.927984,2,144.9
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Number of Records,San Jose CA California 95131 United States,LineString,42.29802588,-101.8421519,2,7175.927984,2,144.9
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Buy.Lon,San Jose CA California 95131 United States,LineString,42.29802588,-101.8421519,-79.85716,7175.927984,2,144.9
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Buy.Lat,San Jose CA California 95131 United States,LineString,42.29802588,-101.8421519,43.30176,7175.927984,2,144.9
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Sell.Lon,Easthampton MA 01027 United States,LineString,42.84049188,-76.23298605,-72.66898,598.261468,15,51
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Sell.Lat,Easthampton MA 01027 United States,LineString,42.84049188,-76.23298605,42.26676,598.261468,15,51
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Number of Records,Easthampton MA 01027 United States,LineString,42.84049188,-76.23298605,1,598.261468,15,51
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Buy.Lon,Easthampton MA 01027 United States,LineString,42.84049188,-76.23298605,-79.85716,598.261468,15,51
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Buy.Lat,Easthampton MA 01027 United States,LineString,42.84049188,-76.23298605,43.30176,598.261468,15,51
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Sell.Lon,Cincinnati OH 45241 United States,LineString,41.3131957,-82.202144,-84.40676,1174.779185,2,140
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Sell.Lat,Cincinnati OH 45241 United States,LineString,41.3131957,-82.202144,39.27988,1174.779185,2,140
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Number of Records,Cincinnati OH 45241 United States,LineString,41.3131957,-82.202144,2,1174.779185,2,140
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Buy.Lon,Cincinnati OH 45241 United States,LineString,41.3131957,-82.202144,-79.85716,1174.779185,2,140
+Burlington ON L7T 0A1 Canada,Invertebrates,Invertebrates,Buy.Lat,Cincinnati OH 45241 United States,LineString,41.3131957,-82.202144,43.30176,1174.779185,2,140
+Mississauga ON L5K 1Z5 Canada,"Cichlid, Flowerhorn (Cichlidae)",Cichlid,Sell.Lon,Waldo FL 32694 United States,LineString,36.6642317,-81.03046319,-82.16732,1545.076186,4,132
+Mississauga ON L5K 1Z5 Canada,"Cichlid, Flowerhorn (Cichlidae)",Cichlid,Sell.Lat,Waldo FL 32694 United States,LineString,36.6642317,-81.03046319,29.78969,1545.076186,4,132
+Mississauga ON L5K 1Z5 Canada,"Cichlid, Flowerhorn (Cichlidae)",Cichlid,Number of Records,Waldo FL 32694 United States,LineString,36.6642317,-81.03046319,1,1545.076186,4,132
+Mississauga ON L5K 1Z5 Canada,"Cichlid, Flowerhorn (Cichlidae)",Cichlid,Buy.Lon,Waldo FL 32694 United States,LineString,36.6642317,-81.03046319,-79.66968,1545.076186,4,132
+Mississauga ON L5K 1Z5 Canada,"Cichlid, Flowerhorn (Cichlidae)",Cichlid,Buy.Lat,Waldo FL 32694 United States,LineString,36.6642317,-81.03046319,43.52584,1545.076186,4,132
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Sell.Lon,Traverse City MI 49686 United States,LineString,44.06863461,-82.70333522,-85.62063,488.9766547,1,24
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Sell.Lat,Traverse City MI 49686 United States,LineString,44.06863461,-82.70333522,44.76306,488.9766547,1,24
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Number of Records,Traverse City MI 49686 United States,LineString,44.06863461,-82.70333522,1,488.9766547,1,24
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Buy.Lon,Traverse City MI 49686 United States,LineString,44.06863461,-82.70333522,-79.85716,488.9766547,1,24
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Buy.Lat,Traverse City MI 49686 United States,LineString,44.06863461,-82.70333522,43.30176,488.9766547,1,24
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Sell.Lon,STOCKERTOWN PA 18083-0400 United States,LineString,42.050104,-77.5159642,-75.26686,473.7934368,1,35
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Sell.Lat,STOCKERTOWN PA 18083-0400 United States,LineString,42.050104,-77.5159642,40.75273,473.7934368,1,35
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Number of Records,STOCKERTOWN PA 18083-0400 United States,LineString,42.050104,-77.5159642,1,473.7934368,1,35
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Buy.Lon,STOCKERTOWN PA 18083-0400 United States,LineString,42.050104,-77.5159642,-79.85716,473.7934368,1,35
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Buy.Lat,STOCKERTOWN PA 18083-0400 United States,LineString,42.050104,-77.5159642,43.30176,473.7934368,1,35
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Sell.Lon,Sheridan WY 82801 United States,LineString,44.85780861,-93.23235825,-106.9562,2164.493516,1,50
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Sell.Lat,Sheridan WY 82801 United States,LineString,44.85780861,-93.23235825,44.79719,2164.493516,1,50
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Number of Records,Sheridan WY 82801 United States,LineString,44.85780861,-93.23235825,1,2164.493516,1,50
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Buy.Lon,Sheridan WY 82801 United States,LineString,44.85780861,-93.23235825,-79.85716,2164.493516,1,50
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Buy.Lat,Sheridan WY 82801 United States,LineString,44.85780861,-93.23235825,43.30176,2164.493516,1,50
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Sell.Lon,Port St. Lucie FL 34984 United States,LineString,35.27331547,-80.12157796,-80.33802,1788.022496,1,100
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Sell.Lat,Port St. Lucie FL 34984 United States,LineString,35.27331547,-80.12157796,27.2444,1788.022496,1,100
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Number of Records,Port St. Lucie FL 34984 United States,LineString,35.27331547,-80.12157796,1,1788.022496,1,100
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Buy.Lon,Port St. Lucie FL 34984 United States,LineString,35.27331547,-80.12157796,-79.85716,1788.022496,1,100
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Buy.Lat,Port St. Lucie FL 34984 United States,LineString,35.27331547,-80.12157796,43.30176,1788.022496,1,100
+Mississauga ON L5K 1Z5 Canada,"Cichlid, South America (Cichlidae)",Cichlid,Sell.Lon,Lancaster Ohio OH 43130 United States,LineString,41.62905041,-81.17782579,-82.59933,489.3343004,1,45
+Mississauga ON L5K 1Z5 Canada,"Cichlid, South America (Cichlidae)",Cichlid,Sell.Lat,Lancaster Ohio OH 43130 United States,LineString,41.62905041,-81.17782579,39.71368,489.3343004,1,45
+Mississauga ON L5K 1Z5 Canada,"Cichlid, South America (Cichlidae)",Cichlid,Number of Records,Lancaster Ohio OH 43130 United States,LineString,41.62905041,-81.17782579,1,489.3343004,1,45
+Mississauga ON L5K 1Z5 Canada,"Cichlid, South America (Cichlidae)",Cichlid,Buy.Lon,Lancaster Ohio OH 43130 United States,LineString,41.62905041,-81.17782579,-79.66968,489.3343004,1,45
+Mississauga ON L5K 1Z5 Canada,"Cichlid, South America (Cichlidae)",Cichlid,Buy.Lat,Lancaster Ohio OH 43130 United States,LineString,41.62905041,-81.17782579,43.52584,489.3343004,1,45
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Sell.Lon,Hialeah FL 33012 United States,LineString,34.58314184,-80.10453336,-80.3046,1941.574162,2,35
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Sell.Lat,Hialeah FL 33012 United States,LineString,34.58314184,-80.10453336,25.86412,1941.574162,2,35
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Number of Records,Hialeah FL 33012 United States,LineString,34.58314184,-80.10453336,1,1941.574162,2,35
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Buy.Lon,Hialeah FL 33012 United States,LineString,34.58314184,-80.10453336,-79.85716,1941.574162,2,35
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Buy.Lat,Hialeah FL 33012 United States,LineString,34.58314184,-80.10453336,43.30176,1941.574162,2,35
+Stoney creek ON L8E 5E7 Canada,"Cichlid, Central America (Cichlidae)",Cichlid,Sell.Lon,hamburg NY 14075 United States,LineString,42.96932233,-79.23798476,-78.82948,87.35363683,1,5
+Stoney creek ON L8E 5E7 Canada,"Cichlid, Central America (Cichlidae)",Cichlid,Sell.Lat,hamburg NY 14075 United States,LineString,42.96932233,-79.23798476,42.71589,87.35363683,1,5
+Stoney creek ON L8E 5E7 Canada,"Cichlid, Central America (Cichlidae)",Cichlid,Number of Records,hamburg NY 14075 United States,LineString,42.96932233,-79.23798476,1,87.35363683,1,5
+Stoney creek ON L8E 5E7 Canada,"Cichlid, Central America (Cichlidae)",Cichlid,Buy.Lon,hamburg NY 14075 United States,LineString,42.96932233,-79.23798476,-79.64986,87.35363683,1,5
+Stoney creek ON L8E 5E7 Canada,"Cichlid, Central America (Cichlidae)",Cichlid,Buy.Lat,hamburg NY 14075 United States,LineString,42.96932233,-79.23798476,43.22129,87.35363683,1,5
+carignan QC j3l 4h4 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Sell.Lon,canton MI 48188 United States,LineString,43.98778453,-78.54177648,-83.48194,885.4542346,13,90
+carignan QC j3l 4h4 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Sell.Lat,canton MI 48188 United States,LineString,43.98778453,-78.54177648,42.30472,885.4542346,13,90
+carignan QC j3l 4h4 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Number of Records,canton MI 48188 United States,LineString,43.98778453,-78.54177648,1,885.4542346,13,90
+carignan QC j3l 4h4 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Buy.Lon,canton MI 48188 United States,LineString,43.98778453,-78.54177648,-73.33334,885.4542346,13,90
+carignan QC j3l 4h4 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Buy.Lat,canton MI 48188 United States,LineString,43.98778453,-78.54177648,45.44617,885.4542346,13,90
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Sell.Lon,canton MI 48188 United States,LineString,42.81753208,-81.68415942,-83.48194,632.2767848,18,83.93
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Sell.Lat,canton MI 48188 United States,LineString,42.81753208,-81.68415942,42.30472,632.2767848,18,83.93
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Number of Records,canton MI 48188 United States,LineString,42.81753208,-81.68415942,2,632.2767848,18,83.93
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Buy.Lon,canton MI 48188 United States,LineString,42.81753208,-81.68415942,-79.85716,632.2767848,18,83.93
+Burlington ON L7T 0A1 Canada,"Cichlid, Angelfish (Pterophyllum)",Cichlid,Buy.Lat,canton MI 48188 United States,LineString,42.81753208,-81.68415942,43.30176,632.2767848,18,83.93
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Sell.Lon,Seymour TN 37865 United States,LineString,39.71721121,-81.83585361,-83.77402,921.3181887,1,60
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Sell.Lat,Seymour TN 37865 United States,LineString,39.71721121,-81.83585361,35.87256,921.3181887,1,60
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Number of Records,Seymour TN 37865 United States,LineString,39.71721121,-81.83585361,1,921.3181887,1,60
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Buy.Lon,Seymour TN 37865 United States,LineString,39.71721121,-81.83585361,-79.66968,921.3181887,1,60
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Buy.Lat,Seymour TN 37865 United States,LineString,39.71721121,-81.83585361,43.52584,921.3181887,1,60
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Sell.Lon,Saylorsburg PA 18353 United States,LineString,42.23137434,-77.45103961,-75.32295,462.6582277,13,61
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Sell.Lat,Saylorsburg PA 18353 United States,LineString,42.23137434,-77.45103961,40.89589,462.6582277,13,61
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Number of Records,Saylorsburg PA 18353 United States,LineString,42.23137434,-77.45103961,1,462.6582277,13,61
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Buy.Lon,Saylorsburg PA 18353 United States,LineString,42.23137434,-77.45103961,-79.66968,462.6582277,13,61
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Buy.Lat,Saylorsburg PA 18353 United States,LineString,42.23137434,-77.45103961,43.52584,462.6582277,13,61
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Sell.Lon,Ocala FL 34478 United States,LineString,36.36081797,-81.01826662,-82.13821,3223.33921,2,240
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Sell.Lat,Ocala FL 34478 United States,LineString,36.36081797,-81.01826662,29.18321,3223.33921,2,240
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Number of Records,Ocala FL 34478 United States,LineString,36.36081797,-81.01826662,2,3223.33921,2,240
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Buy.Lon,Ocala FL 34478 United States,LineString,36.36081797,-81.01826662,-79.66968,3223.33921,2,240
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Buy.Lat,Ocala FL 34478 United States,LineString,36.36081797,-81.01826662,43.52584,3223.33921,2,240
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Sell.Lon,Millville NJ 08332 United States,LineString,41.48714345,-77.28082023,-75.03934,3598.40314,6,1240
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Sell.Lat,Millville NJ 08332 United States,LineString,41.48714345,-77.28082023,39.40206,3598.40314,6,1240
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Number of Records,Millville NJ 08332 United States,LineString,41.48714345,-77.28082023,6,3598.40314,6,1240
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Buy.Lon,Millville NJ 08332 United States,LineString,41.48714345,-77.28082023,-79.66968,3598.40314,6,1240
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Buy.Lat,Millville NJ 08332 United States,LineString,41.48714345,-77.28082023,43.52584,3598.40314,6,1240
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Sell.Lon,Kenmore NY 14217 United States,LineString,43.24656115,-79.26802237,-78.87004,89.94226539,13,51
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Sell.Lat,Kenmore NY 14217 United States,LineString,43.24656115,-79.26802237,42.96589,89.94226539,13,51
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Number of Records,Kenmore NY 14217 United States,LineString,43.24656115,-79.26802237,1,89.94226539,13,51
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Buy.Lon,Kenmore NY 14217 United States,LineString,43.24656115,-79.26802237,-79.66968,89.94226539,13,51
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Buy.Lat,Kenmore NY 14217 United States,LineString,43.24656115,-79.26802237,43.52584,89.94226539,13,51
+Surrey BC v3t5s6 Canada,Catfishes (other),Catfishes,Sell.Lon,Fairfield OH 45014 United States,LineString,45.87567052,-102.0207501,-84.55367,3202.811666,5,46
+Surrey BC v3t5s6 Canada,Catfishes (other),Catfishes,Sell.Lat,Fairfield OH 45014 United States,LineString,45.87567052,-102.0207501,39.32824,3202.811666,5,46
+Surrey BC v3t5s6 Canada,Catfishes (other),Catfishes,Number of Records,Fairfield OH 45014 United States,LineString,45.87567052,-102.0207501,1,3202.811666,5,46
+Surrey BC v3t5s6 Canada,Catfishes (other),Catfishes,Buy.Lon,Fairfield OH 45014 United States,LineString,45.87567052,-102.0207501,-122.8302,3202.811666,5,46
+Surrey BC v3t5s6 Canada,Catfishes (other),Catfishes,Buy.Lat,Fairfield OH 45014 United States,LineString,45.87567052,-102.0207501,49.19031,3202.811666,5,46
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Sell.Lon,Burke VA 22015 United States,LineString,41.16127685,-78.4319804,-77.28074,564.4502897,1,30
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Sell.Lat,Burke VA 22015 United States,LineString,41.16127685,-78.4319804,38.78439,564.4502897,1,30
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Number of Records,Burke VA 22015 United States,LineString,41.16127685,-78.4319804,1,564.4502897,1,30
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Buy.Lon,Burke VA 22015 United States,LineString,41.16127685,-78.4319804,-79.66968,564.4502897,1,30
+Mississauga ON L5K 1Z5 Canada,Catfishes (Corydoradinae),Catfishes,Buy.Lat,Burke VA 22015 United States,LineString,41.16127685,-78.4319804,43.52584,564.4502897,1,30
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lon,wattana Bangkok 10110 Thailand,LineString,75.04441072,101.4861384,100.5864,13651.25153,1,18
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lat,wattana Bangkok 10110 Thailand,LineString,75.04441072,101.4861384,13.73079,13651.25153,1,18
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Number of Records,wattana Bangkok 10110 Thailand,LineString,75.04441072,101.4861384,1,13651.25153,1,18
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lon,wattana Bangkok 10110 Thailand,LineString,75.04441072,101.4861384,-79.72158,13651.25153,1,18
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lat,wattana Bangkok 10110 Thailand,LineString,75.04441072,101.4861384,43.63724,13651.25153,1,18
+Mississauga ON L5R 3C7 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lon,wattana Bangkok 10110 Thailand,LineString,75.06167889,101.3690525,100.5864,13654.9863,1,15
+Mississauga ON L5R 3C7 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lat,wattana Bangkok 10110 Thailand,LineString,75.06167889,101.3690525,13.73079,13654.9863,1,15
+Mississauga ON L5R 3C7 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Number of Records,wattana Bangkok 10110 Thailand,LineString,75.06167889,101.3690525,1,13654.9863,1,15
+Mississauga ON L5R 3C7 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lon,wattana Bangkok 10110 Thailand,LineString,75.06167889,101.3690525,-79.68091,13654.9863,1,15
+Mississauga ON L5R 3C7 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lat,wattana Bangkok 10110 Thailand,LineString,75.06167889,101.3690525,43.60386,13654.9863,1,15
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,wattana Bangkok 10110 Thailand,LineString,74.81300366,100.7961653,100.5864,27198.6134,2,40
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,wattana Bangkok 10110 Thailand,LineString,74.81300366,100.7961653,13.73079,27198.6134,2,40
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,wattana Bangkok 10110 Thailand,LineString,74.81300366,100.7961653,2,27198.6134,2,40
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,wattana Bangkok 10110 Thailand,LineString,74.81300366,100.7961653,-79.48761,27198.6134,2,40
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,wattana Bangkok 10110 Thailand,LineString,74.81300366,100.7961653,44.10452,27198.6134,2,40
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,wattana Bangkok 10110 Thailand,LineString,75.20947179,101.9107812,100.5864,27377.02574,2,42
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,wattana Bangkok 10110 Thailand,LineString,75.20947179,101.9107812,13.73079,27377.02574,2,42
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,wattana Bangkok 10110 Thailand,LineString,75.20947179,101.9107812,2,27377.02574,2,42
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,wattana Bangkok 10110 Thailand,LineString,75.20947179,101.9107812,-79.85716,27377.02574,2,42
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,wattana Bangkok 10110 Thailand,LineString,75.20947179,101.9107812,43.30176,27377.02574,2,42
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lon,thailand Kanchanaburi 71260 Thailand,LineString,75.08723442,96.86362265,99.40832,13637.50981,1,25
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lat,thailand Kanchanaburi 71260 Thailand,LineString,75.08723442,96.86362265,13.84942,13637.50981,1,25
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Number of Records,thailand Kanchanaburi 71260 Thailand,LineString,75.08723442,96.86362265,1,13637.50981,1,25
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lon,thailand Kanchanaburi 71260 Thailand,LineString,75.08723442,96.86362265,-79.72158,13637.50981,1,25
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lat,thailand Kanchanaburi 71260 Thailand,LineString,75.08723442,96.86362265,43.63724,13637.50981,1,25
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Sriracha Chonburi 20110 Thailand,LineString,74.52667701,102.1080921,100.9314,13662.00807,1,20
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Sriracha Chonburi 20110 Thailand,LineString,74.52667701,102.1080921,13.1663,13662.00807,1,20
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Sriracha Chonburi 20110 Thailand,LineString,74.52667701,102.1080921,1,13662.00807,1,20
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Sriracha Chonburi 20110 Thailand,LineString,74.52667701,102.1080921,-79.48761,13662.00807,1,20
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Sriracha Chonburi 20110 Thailand,LineString,74.52667701,102.1080921,44.10452,13662.00807,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,samutsakorn thailand 74110 Thailand,LineString,75.17005751,100.6539835,100.2712,13698.46432,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lon,samutsakorn thailand 74110 Thailand,LineString,75.17005751,100.6539835,100.2712,13698.46432,1,50
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,samutsakorn thailand 74110 Thailand,LineString,75.17005751,100.6539835,13.64272,13698.46432,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lat,samutsakorn thailand 74110 Thailand,LineString,75.17005751,100.6539835,13.64272,13698.46432,1,50
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,samutsakorn thailand 74110 Thailand,LineString,75.17005751,100.6539835,1,13698.46432,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Number of Records,samutsakorn thailand 74110 Thailand,LineString,75.17005751,100.6539835,1,13698.46432,1,50
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,samutsakorn thailand 74110 Thailand,LineString,75.17005751,100.6539835,-79.85716,13698.46432,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lon,samutsakorn thailand 74110 Thailand,LineString,75.17005751,100.6539835,-79.85716,13698.46432,1,50
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,samutsakorn thailand 74110 Thailand,LineString,75.17005751,100.6539835,43.30176,13698.46432,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lat,samutsakorn thailand 74110 Thailand,LineString,75.17005751,100.6539835,43.30176,13698.46432,1,50
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lon,Samutprakarn Samutprakarn 10540 Thailand,LineString,74.99250609,102.1443963,100.7549,13661.96654,1,50
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lat,Samutprakarn Samutprakarn 10540 Thailand,LineString,74.99250609,102.1443963,13.63357,13661.96654,1,50
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Number of Records,Samutprakarn Samutprakarn 10540 Thailand,LineString,74.99250609,102.1443963,1,13661.96654,1,50
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lon,Samutprakarn Samutprakarn 10540 Thailand,LineString,74.99250609,102.1443963,-79.72158,13661.96654,1,50
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lat,Samutprakarn Samutprakarn 10540 Thailand,LineString,74.99250609,102.1443963,43.63724,13661.96654,1,50
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Samutprakan 10270 Thailand,LineString,73.33006162,86.10315215,100.6112,26854.49848,2,50
+Montreal QC H2K 2S1 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Sell.Lon,Samutprakan 10270 Thailand,LineString,73.33006162,86.10315215,100.6112,26854.49848,2,30
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Samutprakan 10270 Thailand,LineString,73.33006162,86.10315215,13.60864,26854.49848,2,50
+Montreal QC H2K 2S1 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Sell.Lat,Samutprakan 10270 Thailand,LineString,73.33006162,86.10315215,13.60864,26854.49848,2,30
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Samutprakan 10270 Thailand,LineString,73.33006162,86.10315215,2,26854.49848,2,50
+Montreal QC H2K 2S1 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Number of Records,Samutprakan 10270 Thailand,LineString,73.33006162,86.10315215,2,26854.49848,2,30
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Samutprakan 10270 Thailand,LineString,73.33006162,86.10315215,-73.55552,26854.49848,2,50
+Montreal QC H2K 2S1 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Buy.Lon,Samutprakan 10270 Thailand,LineString,73.33006162,86.10315215,-73.55552,26854.49848,2,30
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Samutprakan 10270 Thailand,LineString,73.33006162,86.10315215,45.53734,26854.49848,2,50
+Montreal QC H2K 2S1 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Buy.Lat,Samutprakan 10270 Thailand,LineString,73.33006162,86.10315215,45.53734,26854.49848,2,30
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lon,ridgefield CT 06877 United States,LineString,42.45088367,-76.52413701,-73.48873,565.3749615,1,75
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lat,ridgefield CT 06877 United States,LineString,42.45088367,-76.52413701,41.2929,565.3749615,1,75
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Number of Records,ridgefield CT 06877 United States,LineString,42.45088367,-76.52413701,1,565.3749615,1,75
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lon,ridgefield CT 06877 United States,LineString,42.45088367,-76.52413701,-79.66968,565.3749615,1,75
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lat,ridgefield CT 06877 United States,LineString,42.45088367,-76.52413701,43.52584,565.3749615,1,75
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lon,Rayong Rayong 21000 Thailand,LineString,74.49696841,104.1601564,101.2816,13767.31655,2,16
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lat,Rayong Rayong 21000 Thailand,LineString,74.49696841,104.1601564,12.6814,13767.31655,2,16
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Number of Records,Rayong Rayong 21000 Thailand,LineString,74.49696841,104.1601564,1,13767.31655,2,16
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lon,Rayong Rayong 21000 Thailand,LineString,74.49696841,104.1601564,-79.72158,13767.31655,2,16
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lat,Rayong Rayong 21000 Thailand,LineString,74.49696841,104.1601564,43.63724,13767.31655,2,16
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Rayong Rayong 21000 Thailand,LineString,74.65655537,104.6192991,101.2816,41413.2375,3,80
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Rayong Rayong 21000 Thailand,LineString,74.65655537,104.6192991,12.6814,41413.2375,3,80
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Rayong Rayong 21000 Thailand,LineString,74.65655537,104.6192991,3,41413.2375,3,80
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Rayong Rayong 21000 Thailand,LineString,74.65655537,104.6192991,-79.85716,41413.2375,3,80
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Rayong Rayong 21000 Thailand,LineString,74.65655537,104.6192991,43.30176,41413.2375,3,80
+Montreal QC H2K 2S1 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Sell.Lon,Rayong 21000 Thailand,LineString,73.01458784,88.50701686,101.2816,13535.84681,1,20
+Montreal QC H2K 2S1 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Sell.Lat,Rayong 21000 Thailand,LineString,73.01458784,88.50701686,12.6814,13535.84681,1,20
+Montreal QC H2K 2S1 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Number of Records,Rayong 21000 Thailand,LineString,73.01458784,88.50701686,1,13535.84681,1,20
+Montreal QC H2K 2S1 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Buy.Lon,Rayong 21000 Thailand,LineString,73.01458784,88.50701686,-73.55552,13535.84681,1,20
+Montreal QC H2K 2S1 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Buy.Lat,Rayong 21000 Thailand,LineString,73.01458784,88.50701686,45.53734,13535.84681,1,20
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,rayong 21000 Thailand,LineString,74.27423087,103.4247494,101.2816,13715.64736,2,26
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,rayong 21000 Thailand,LineString,74.27423087,103.4247494,12.6814,13715.64736,2,26
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,rayong 21000 Thailand,LineString,74.27423087,103.4247494,1,13715.64736,2,26
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,rayong 21000 Thailand,LineString,74.27423087,103.4247494,-79.48761,13715.64736,2,26
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,rayong 21000 Thailand,LineString,74.27423087,103.4247494,44.10452,13715.64736,2,26
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,rayong 21000 Thailand,LineString,74.65655537,104.6192991,101.2816,41413.2375,3,120
+Burlington ON L7T 0A1 Canada,"Betta, Delta/Super Delta (Betta splendens)",Betta (Betta splendens),Sell.Lon,Rayong 21000 Thailand,LineString,74.65655537,104.6192991,101.2816,13804.4125,2,14
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,rayong 21000 Thailand,LineString,74.65655537,104.6192991,12.6814,41413.2375,3,120
+Burlington ON L7T 0A1 Canada,"Betta, Delta/Super Delta (Betta splendens)",Betta (Betta splendens),Sell.Lat,Rayong 21000 Thailand,LineString,74.65655537,104.6192991,12.6814,13804.4125,2,14
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,rayong 21000 Thailand,LineString,74.65655537,104.6192991,3,41413.2375,3,120
+Burlington ON L7T 0A1 Canada,"Betta, Delta/Super Delta (Betta splendens)",Betta (Betta splendens),Number of Records,Rayong 21000 Thailand,LineString,74.65655537,104.6192991,1,13804.4125,2,14
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,rayong 21000 Thailand,LineString,74.65655537,104.6192991,-79.85716,41413.2375,3,120
+Burlington ON L7T 0A1 Canada,"Betta, Delta/Super Delta (Betta splendens)",Betta (Betta splendens),Buy.Lon,Rayong 21000 Thailand,LineString,74.65655537,104.6192991,-79.85716,13804.4125,2,14
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,rayong 21000 Thailand,LineString,74.65655537,104.6192991,43.30176,41413.2375,3,120
+Burlington ON L7T 0A1 Canada,"Betta, Delta/Super Delta (Betta splendens)",Betta (Betta splendens),Buy.Lat,Rayong 21000 Thailand,LineString,74.65655537,104.6192991,43.30176,13804.4125,2,14
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lon,Ratchaburi 70120 Thailand,LineString,74.78281837,97.57493811,99.74556,13602.45248,1,15
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lat,Ratchaburi 70120 Thailand,LineString,74.78281837,97.57493811,13.69834,13602.45248,1,15
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Number of Records,Ratchaburi 70120 Thailand,LineString,74.78281837,97.57493811,1,13602.45248,1,15
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lon,Ratchaburi 70120 Thailand,LineString,74.78281837,97.57493811,-79.48761,13602.45248,1,15
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lat,Ratchaburi 70120 Thailand,LineString,74.78281837,97.57493811,44.10452,13602.45248,1,15
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lon,Pravate Bangkok 10250 Thailand,LineString,75.03684031,101.7485696,100.6534,40957.93791,3,57.77
+Mississauga ON L5W1V9 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lon,Pravate Bangkok 10250 Thailand,LineString,75.03684031,101.7485696,100.6534,13652.64597,1,15.77
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lat,Pravate Bangkok 10250 Thailand,LineString,75.03684031,101.7485696,13.71793,40957.93791,3,57.77
+Mississauga ON L5W1V9 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lat,Pravate Bangkok 10250 Thailand,LineString,75.03684031,101.7485696,13.71793,13652.64597,1,15.77
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Number of Records,Pravate Bangkok 10250 Thailand,LineString,75.03684031,101.7485696,3,40957.93791,3,57.77
+Mississauga ON L5W1V9 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Number of Records,Pravate Bangkok 10250 Thailand,LineString,75.03684031,101.7485696,1,13652.64597,1,15.77
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lon,Pravate Bangkok 10250 Thailand,LineString,75.03684031,101.7485696,-79.72158,40957.93791,3,57.77
+Mississauga ON L5W1V9 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lon,Pravate Bangkok 10250 Thailand,LineString,75.03684031,101.7485696,-79.72158,13652.64597,1,15.77
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lat,Pravate Bangkok 10250 Thailand,LineString,75.03684031,101.7485696,43.63724,40957.93791,3,57.77
+Mississauga ON L5W1V9 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lat,Pravate Bangkok 10250 Thailand,LineString,75.03684031,101.7485696,43.63724,13652.64597,1,15.77
+Mississauga ON L5R 3C7 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lon,Pothong Angthong 14120 Thailand,LineString,75.53919951,100.5303206,100.3722,13549.1093,1,15
+Mississauga ON L5R 3C7 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lat,Pothong Angthong 14120 Thailand,LineString,75.53919951,100.5303206,14.6824,13549.1093,1,15
+Mississauga ON L5R 3C7 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Number of Records,Pothong Angthong 14120 Thailand,LineString,75.53919951,100.5303206,1,13549.1093,1,15
+Mississauga ON L5R 3C7 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lon,Pothong Angthong 14120 Thailand,LineString,75.53919951,100.5303206,-79.68091,13549.1093,1,15
+Mississauga ON L5R 3C7 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lat,Pothong Angthong 14120 Thailand,LineString,75.53919951,100.5303206,43.60386,13549.1093,1,15
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lon,Petchburi 76160 Thailand,LineString,74.49381815,97.00173279,99.5896,13665.1689,1,20
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lat,Petchburi 76160 Thailand,LineString,74.49381815,97.00173279,13.133,13665.1689,1,20
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Number of Records,Petchburi 76160 Thailand,LineString,74.49381815,97.00173279,1,13665.1689,1,20
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lon,Petchburi 76160 Thailand,LineString,74.49381815,97.00173279,-79.48761,13665.1689,1,20
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lat,Petchburi 76160 Thailand,LineString,74.49381815,97.00173279,44.10452,13665.1689,1,20
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lon,Pensacola FL 32507 United States,LineString,36.98956731,-83.86648206,-87.391,1619.973659,1,60
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lat,Pensacola FL 32507 United States,LineString,36.98956731,-83.86648206,30.32917,1619.973659,1,60
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Number of Records,Pensacola FL 32507 United States,LineString,36.98956731,-83.86648206,1,1619.973659,1,60
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lon,Pensacola FL 32507 United States,LineString,36.98956731,-83.86648206,-79.66968,1619.973659,1,60
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lat,Pensacola FL 32507 United States,LineString,36.98956731,-83.86648206,43.52584,1619.973659,1,60
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lon,Orem UT 84057 United States,LineString,43.04939487,-96.09961538,-111.7018,2660.475874,10,35
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lat,Orem UT 84057 United States,LineString,43.04939487,-96.09961538,40.31504,2660.475874,10,35
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Number of Records,Orem UT 84057 United States,LineString,43.04939487,-96.09961538,1,2660.475874,10,35
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lon,Orem UT 84057 United States,LineString,43.04939487,-96.09961538,-79.66968,2660.475874,10,35
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lat,Orem UT 84057 United States,LineString,43.04939487,-96.09961538,43.52584,2660.475874,10,35
+holland landing ON l9n1e8 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Sell.Lon,Nontaburi HI 11140 Thailand,LineString,74.86960558,99.93112294,100.361,13586.59789,1,30
+holland landing ON l9n1e8 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Sell.Lat,Nontaburi HI 11140 Thailand,LineString,74.86960558,99.93112294,13.84483,13586.59789,1,30
+holland landing ON l9n1e8 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Number of Records,Nontaburi HI 11140 Thailand,LineString,74.86960558,99.93112294,1,13586.59789,1,30
+holland landing ON l9n1e8 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Buy.Lon,Nontaburi HI 11140 Thailand,LineString,74.86960558,99.93112294,-79.48761,13586.59789,1,30
+holland landing ON l9n1e8 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Buy.Lat,Nontaburi HI 11140 Thailand,LineString,74.86960558,99.93112294,44.10452,13586.59789,1,30
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Nakornprathom 73120 Thailand,LineString,73.33325516,84.67858081,100.1927,13400.20263,1,25
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Nakornprathom 73120 Thailand,LineString,73.33325516,84.67858081,13.81758,13400.20263,1,25
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Nakornprathom 73120 Thailand,LineString,73.33325516,84.67858081,1,13400.20263,1,25
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Nakornprathom 73120 Thailand,LineString,73.33325516,84.67858081,-73.55552,13400.20263,1,25
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Nakornprathom 73120 Thailand,LineString,73.33325516,84.67858081,45.53734,13400.20263,1,25
+Mississauga ON L5R 3C7 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Nakornprathom 73120 Thailand,LineString,75.10646072,99.82207624,100.1927,13645.36993,1,20
+Mississauga ON L5R 3C7 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Nakornprathom 73120 Thailand,LineString,75.10646072,99.82207624,13.81758,13645.36993,1,20
+Mississauga ON L5R 3C7 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Nakornprathom 73120 Thailand,LineString,75.10646072,99.82207624,1,13645.36993,1,20
+Mississauga ON L5R 3C7 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Nakornprathom 73120 Thailand,LineString,75.10646072,99.82207624,-79.68091,13645.36993,1,20
+Mississauga ON L5R 3C7 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Nakornprathom 73120 Thailand,LineString,75.10646072,99.82207624,43.60386,13645.36993,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Nakornprathom 73120 Thailand,LineString,75.25784626,100.3418335,100.1927,27358.02094,3,42
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Nakornprathom 73120 Thailand,LineString,75.25784626,100.3418335,13.81758,27358.02094,3,42
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Nakornprathom 73120 Thailand,LineString,75.25784626,100.3418335,2,27358.02094,3,42
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Nakornprathom 73120 Thailand,LineString,75.25784626,100.3418335,-79.85716,27358.02094,3,42
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Nakornprathom 73120 Thailand,LineString,75.25784626,100.3418335,43.30176,27358.02094,3,42
+Mississauga ON L5R 3C7 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Nakornchaisri Nakornpathom 73120 Thailand,LineString,75.09434137,99.82576566,100.1936,27296.13922,2,45
+Mississauga ON L5R 3C7 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Nakornchaisri Nakornpathom 73120 Thailand,LineString,75.09434137,99.82576566,13.79333,27296.13922,2,45
+Mississauga ON L5R 3C7 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Nakornchaisri Nakornpathom 73120 Thailand,LineString,75.09434137,99.82576566,2,27296.13922,2,45
+Mississauga ON L5R 3C7 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Nakornchaisri Nakornpathom 73120 Thailand,LineString,75.09434137,99.82576566,-79.68091,27296.13922,2,45
+Mississauga ON L5R 3C7 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Nakornchaisri Nakornpathom 73120 Thailand,LineString,75.09434137,99.82576566,43.60386,27296.13922,2,45
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Nakornchaisri Nakornpathom 73120 Thailand,LineString,75.24571892,100.3453624,100.1936,54726.83956,4,105
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Nakornchaisri Nakornpathom 73120 Thailand,LineString,75.24571892,100.3453624,13.79333,54726.83956,4,105
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Nakornchaisri Nakornpathom 73120 Thailand,LineString,75.24571892,100.3453624,4,54726.83956,4,105
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Nakornchaisri Nakornpathom 73120 Thailand,LineString,75.24571892,100.3453624,-79.85716,54726.83956,4,105
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Nakornchaisri Nakornpathom 73120 Thailand,LineString,75.24571892,100.3453624,43.30176,54726.83956,4,105
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,nakonpathom Thailand 73120 Thailand,LineString,75.25784626,100.3418335,100.1927,13679.01047,1,25
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,nakonpathom Thailand 73120 Thailand,LineString,75.25784626,100.3418335,13.81758,13679.01047,1,25
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,nakonpathom Thailand 73120 Thailand,LineString,75.25784626,100.3418335,1,13679.01047,1,25
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,nakonpathom Thailand 73120 Thailand,LineString,75.25784626,100.3418335,-79.85716,13679.01047,1,25
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,nakonpathom Thailand 73120 Thailand,LineString,75.25784626,100.3418335,43.30176,13679.01047,1,25
+Mississauga ON L5R 3C7 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Nakhonpathom Nakhonpathom 73000 Thailand,LineString,75.10310037,99.21110546,100.0373,13645.71369,1,23
+Mississauga ON L5R 3C7 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Nakhonpathom Nakhonpathom 73000 Thailand,LineString,75.10310037,99.21110546,13.81403,13645.71369,1,23
+Mississauga ON L5R 3C7 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Nakhonpathom Nakhonpathom 73000 Thailand,LineString,75.10310037,99.21110546,1,13645.71369,1,23
+Mississauga ON L5R 3C7 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Nakhonpathom Nakhonpathom 73000 Thailand,LineString,75.10310037,99.21110546,-79.68091,13645.71369,1,23
+Mississauga ON L5R 3C7 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Nakhonpathom Nakhonpathom 73000 Thailand,LineString,75.10310037,99.21110546,43.60386,13645.71369,1,23
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lon,Nakhonpathom Nakhonpathom 73000 Thailand,LineString,74.84934496,98.68930626,100.0373,40769.5932,3,45
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lat,Nakhonpathom Nakhonpathom 73000 Thailand,LineString,74.84934496,98.68930626,13.81403,40769.5932,3,45
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Number of Records,Nakhonpathom Nakhonpathom 73000 Thailand,LineString,74.84934496,98.68930626,3,40769.5932,3,45
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lon,Nakhonpathom Nakhonpathom 73000 Thailand,LineString,74.84934496,98.68930626,-79.48761,40769.5932,3,45
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lat,Nakhonpathom Nakhonpathom 73000 Thailand,LineString,74.84934496,98.68930626,44.10452,40769.5932,3,45
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Nakhonchaisri Nakhonpathom 73120 Thailand,LineString,73.32268899,84.66938572,100.1886,67011.35655,5,128
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Nakhonchaisri Nakhonpathom 73120 Thailand,LineString,73.32268899,84.66938572,13.79857,67011.35655,5,128
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Nakhonchaisri Nakhonpathom 73120 Thailand,LineString,73.32268899,84.66938572,5,67011.35655,5,128
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Nakhonchaisri Nakhonpathom 73120 Thailand,LineString,73.32268899,84.66938572,-73.55552,67011.35655,5,128
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Nakhonchaisri Nakhonpathom 73120 Thailand,LineString,73.32268899,84.66938572,45.53734,67011.35655,5,128
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lon,Nakhonchaisri Nakhonpathom 73120 Thailand,LineString,75.08046391,99.9258688,100.1886,27287.55336,2,55
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lat,Nakhonchaisri Nakhonpathom 73120 Thailand,LineString,75.08046391,99.9258688,13.79857,27287.55336,2,55
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Number of Records,Nakhonchaisri Nakhonpathom 73120 Thailand,LineString,75.08046391,99.9258688,2,27287.55336,2,55
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lon,Nakhonchaisri Nakhonpathom 73120 Thailand,LineString,75.08046391,99.9258688,-79.72158,27287.55336,2,55
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lat,Nakhonchaisri Nakhonpathom 73120 Thailand,LineString,75.08046391,99.9258688,43.63724,27287.55336,2,55
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Nakhonchaisri Nakhonpathom 73120 Thailand,LineString,75.24835129,100.3254258,100.1886,191535.7776,18,396
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Nakhonchaisri Nakhonpathom 73120 Thailand,LineString,75.24835129,100.3254258,13.79857,191535.7776,18,396
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Nakhonchaisri Nakhonpathom 73120 Thailand,LineString,75.24835129,100.3254258,14,191535.7776,18,396
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Nakhonchaisri Nakhonpathom 73120 Thailand,LineString,75.24835129,100.3254258,-79.85716,191535.7776,18,396
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Nakhonchaisri Nakhonpathom 73120 Thailand,LineString,75.24835129,100.3254258,43.30176,191535.7776,18,396
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lon,Mueng Chonburi 20130 Thailand,LineString,74.97039947,103.4012883,100.9654,13738.604,1,16
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lat,Mueng Chonburi 20130 Thailand,LineString,74.97039947,103.4012883,13.27725,13738.604,1,16
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Number of Records,Mueng Chonburi 20130 Thailand,LineString,74.97039947,103.4012883,1,13738.604,1,16
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lon,Mueng Chonburi 20130 Thailand,LineString,74.97039947,103.4012883,-79.85716,13738.604,1,16
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lat,Mueng Chonburi 20130 Thailand,LineString,74.97039947,103.4012883,43.30176,13738.604,1,16
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lon,Muang Ratchaburi 70000 Thailand,LineString,74.95506781,98.3681584,99.79018,27340.45852,4,52
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lat,Muang Ratchaburi 70000 Thailand,LineString,74.95506781,98.3681584,13.55926,27340.45852,4,52
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Number of Records,Muang Ratchaburi 70000 Thailand,LineString,74.95506781,98.3681584,2,27340.45852,4,52
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lon,Muang Ratchaburi 70000 Thailand,LineString,74.95506781,98.3681584,-79.72158,27340.45852,4,52
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lat,Muang Ratchaburi 70000 Thailand,LineString,74.95506781,98.3681584,43.63724,27340.45852,4,52
+Mississauga ON L5R 3C7 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lon,Muang Nakhonpathom 73000 Thailand,LineString,75.10822754,99.11776984,100.0136,27288.96694,2,35
+Mississauga ON L5R 3C7 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lat,Muang Nakhonpathom 73000 Thailand,LineString,75.10822754,99.11776984,13.82498,27288.96694,2,35
+Mississauga ON L5R 3C7 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Number of Records,Muang Nakhonpathom 73000 Thailand,LineString,75.10822754,99.11776984,2,27288.96694,2,35
+Mississauga ON L5R 3C7 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lon,Muang Nakhonpathom 73000 Thailand,LineString,75.10822754,99.11776984,-79.68091,27288.96694,2,35
+Mississauga ON L5R 3C7 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lat,Muang Nakhonpathom 73000 Thailand,LineString,75.10822754,99.11776984,43.60386,27288.96694,2,35
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lon,Muang Nakhonpathom 73000 Thailand,LineString,75.26118181,99.62699627,100.0136,13678.17508,1,15
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lat,Muang Nakhonpathom 73000 Thailand,LineString,75.26118181,99.62699627,13.82498,13678.17508,1,15
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Number of Records,Muang Nakhonpathom 73000 Thailand,LineString,75.26118181,99.62699627,1,13678.17508,1,15
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lon,Muang Nakhonpathom 73000 Thailand,LineString,75.26118181,99.62699627,-79.85716,13678.17508,1,15
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lat,Muang Nakhonpathom 73000 Thailand,LineString,75.26118181,99.62699627,43.30176,13678.17508,1,15
+carignan QC j3l 4h4 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Montreal QC H1T 4C1 Canada,LineString,45.50499709,-73.45718058,-73.58128,46.70447902,2,60
+carignan QC j3l 4h4 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Montreal QC H1T 4C1 Canada,LineString,45.50499709,-73.45718058,45.56369,46.70447902,2,60
+carignan QC j3l 4h4 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Montreal QC H1T 4C1 Canada,LineString,45.50499709,-73.45718058,2,46.70447902,2,60
+carignan QC j3l 4h4 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Montreal QC H1T 4C1 Canada,LineString,45.50499709,-73.45718058,-73.33334,46.70447902,2,60
+carignan QC j3l 4h4 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Montreal QC H1T 4C1 Canada,LineString,45.50499709,-73.45718058,45.44617,46.70447902,2,60
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lon,McDonough GA 30252 United States,LineString,38.39400352,-82.14849803,-84.14686,1158.668575,1,30
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lat,McDonough GA 30252 United States,LineString,38.39400352,-82.14849803,33.44734,1158.668575,1,30
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Number of Records,McDonough GA 30252 United States,LineString,38.39400352,-82.14849803,1,1158.668575,1,30
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lon,McDonough GA 30252 United States,LineString,38.39400352,-82.14849803,-79.85716,1158.668575,1,30
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lat,McDonough GA 30252 United States,LineString,38.39400352,-82.14849803,43.30176,1158.668575,1,30
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lon,Manteca CA 95337 United States,LineString,42.55456482,-101.3942679,-121.2397,3531.593669,1,190
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lat,Manteca CA 95337 United States,LineString,42.55456482,-101.3942679,37.76303,3531.593669,1,190
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Number of Records,Manteca CA 95337 United States,LineString,42.55456482,-101.3942679,1,3531.593669,1,190
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lon,Manteca CA 95337 United States,LineString,42.55456482,-101.3942679,-79.66968,3531.593669,1,190
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lat,Manteca CA 95337 United States,LineString,42.55456482,-101.3942679,43.52584,3531.593669,1,190
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Lamlukka Pratumtani 12150 Thailand,LineString,75.32401636,102.8599374,100.8226,27322.5642,2,40
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lon,Lamlukka Pratumtani 12150 Thailand,LineString,75.32401636,102.8599374,100.8226,54645.1284,4,70
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Lamlukka Pratumtani 12150 Thailand,LineString,75.32401636,102.8599374,13.97347,27322.5642,2,40
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lat,Lamlukka Pratumtani 12150 Thailand,LineString,75.32401636,102.8599374,13.97347,54645.1284,4,70
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Lamlukka Pratumtani 12150 Thailand,LineString,75.32401636,102.8599374,2,27322.5642,2,40
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Number of Records,Lamlukka Pratumtani 12150 Thailand,LineString,75.32401636,102.8599374,4,54645.1284,4,70
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Lamlukka Pratumtani 12150 Thailand,LineString,75.32401636,102.8599374,-79.85716,27322.5642,2,40
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lon,Lamlukka Pratumtani 12150 Thailand,LineString,75.32401636,102.8599374,-79.85716,54645.1284,4,70
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Lamlukka Pratumtani 12150 Thailand,LineString,75.32401636,102.8599374,43.30176,27322.5642,2,40
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lat,Lamlukka Pratumtani 12150 Thailand,LineString,75.32401636,102.8599374,43.30176,54645.1284,4,70
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lon,kaneohe HI 96744 United States,LineString,39.18612817,-124.4982186,-157.7974,14924.66952,10,119
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lat,kaneohe HI 96744 United States,LineString,39.18612817,-124.4982186,21.39965,14924.66952,10,119
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Number of Records,kaneohe HI 96744 United States,LineString,39.18612817,-124.4982186,2,14924.66952,10,119
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lon,kaneohe HI 96744 United States,LineString,39.18612817,-124.4982186,-79.66968,14924.66952,10,119
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lat,kaneohe HI 96744 United States,LineString,39.18612817,-124.4982186,43.52584,14924.66952,10,119
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Kampangphet Kampangphet 62000 Thailand,LineString,76.15318726,96.48962202,99.50061,79768.25646,7,150
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Kampangphet Kampangphet 62000 Thailand,LineString,76.15318726,96.48962202,16.46001,79768.25646,7,150
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Kampangphet Kampangphet 62000 Thailand,LineString,76.15318726,96.48962202,6,79768.25646,7,150
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Kampangphet Kampangphet 62000 Thailand,LineString,76.15318726,96.48962202,-79.48761,79768.25646,7,150
+holland landing ON l9n1e8 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Kampangphet Kampangphet 62000 Thailand,LineString,76.15318726,96.48962202,44.10452,79768.25646,7,150
+Mississauga ON L5W1V9 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Jakarta 12430 Indonesia,LineString,63.69600372,123.4360312,106.7972,15831.62993,1,20
+Mississauga ON L5W1V9 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Jakarta 12430 Indonesia,LineString,63.69600372,123.4360312,-6.292298,15831.62993,1,20
+Mississauga ON L5W1V9 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Jakarta 12430 Indonesia,LineString,63.69600372,123.4360312,1,15831.62993,1,20
+Mississauga ON L5W1V9 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Jakarta 12430 Indonesia,LineString,63.69600372,123.4360312,-79.72158,15831.62993,1,20
+Mississauga ON L5W1V9 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Jakarta 12430 Indonesia,LineString,63.69600372,123.4360312,43.63724,15831.62993,1,20
+Surrey BC v3t5s6 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lon,Fairfield OH 45014 United States,LineString,45.87567052,-102.0207501,-84.55367,3202.811666,1,30
+Surrey BC v3t5s6 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lat,Fairfield OH 45014 United States,LineString,45.87567052,-102.0207501,39.32824,3202.811666,1,30
+Surrey BC v3t5s6 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Number of Records,Fairfield OH 45014 United States,LineString,45.87567052,-102.0207501,1,3202.811666,1,30
+Surrey BC v3t5s6 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lon,Fairfield OH 45014 United States,LineString,45.87567052,-102.0207501,-122.8302,3202.811666,1,30
+Surrey BC v3t5s6 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lat,Fairfield OH 45014 United States,LineString,45.87567052,-102.0207501,49.19031,3202.811666,1,30
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lon,columbus OH 43232 United States,LineString,41.73218563,-81.31729104,-82.87483,1445.888603,3,125
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lat,columbus OH 43232 United States,LineString,41.73218563,-81.31729104,39.91628,1445.888603,3,125
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Number of Records,columbus OH 43232 United States,LineString,41.73218563,-81.31729104,3,1445.888603,3,125
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lon,columbus OH 43232 United States,LineString,41.73218563,-81.31729104,-79.66968,1445.888603,3,125
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lat,columbus OH 43232 United States,LineString,41.73218563,-81.31729104,43.52584,1445.888603,3,125
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lon,Ciledug 15144 Indonesia,LineString,63.68668526,122.0518316,106.6733,31555.08236,2,40
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lat,Ciledug 15144 Indonesia,LineString,63.68668526,122.0518316,-6.219621,31555.08236,2,40
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Number of Records,Ciledug 15144 Indonesia,LineString,63.68668526,122.0518316,2,31555.08236,2,40
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lon,Ciledug 15144 Indonesia,LineString,63.68668526,122.0518316,-79.48761,31555.08236,2,40
+holland landing ON l9n1e8 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lat,Ciledug 15144 Indonesia,LineString,63.68668526,122.0518316,44.10452,31555.08236,2,40
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lon,chonburi 20180 Thailand,LineString,74.51351364,102.6912978,100.9016,13767.57434,1,20
+Mississauga ON L5W1V9 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Chonburi 20180 Thailand,LineString,74.51351364,102.6912978,100.9016,13767.57434,1,30
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lat,chonburi 20180 Thailand,LineString,74.51351364,102.6912978,12.68366,13767.57434,1,20
+Mississauga ON L5W1V9 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Chonburi 20180 Thailand,LineString,74.51351364,102.6912978,12.68366,13767.57434,1,30
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Number of Records,chonburi 20180 Thailand,LineString,74.51351364,102.6912978,1,13767.57434,1,20
+Mississauga ON L5W1V9 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Chonburi 20180 Thailand,LineString,74.51351364,102.6912978,1,13767.57434,1,30
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lon,chonburi 20180 Thailand,LineString,74.51351364,102.6912978,-79.72158,13767.57434,1,20
+Mississauga ON L5W1V9 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Chonburi 20180 Thailand,LineString,74.51351364,102.6912978,-79.72158,13767.57434,1,30
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lat,chonburi 20180 Thailand,LineString,74.51351364,102.6912978,43.63724,13767.57434,1,20
+Mississauga ON L5W1V9 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Chonburi 20180 Thailand,LineString,74.51351364,102.6912978,43.63724,13767.57434,1,30
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lon,BKK 10210 Thailand,LineString,75.13093884,101.4868008,100.5859,27263.97852,2,45
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lat,BKK 10210 Thailand,LineString,75.13093884,101.4868008,13.90383,27263.97852,2,45
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Number of Records,BKK 10210 Thailand,LineString,75.13093884,101.4868008,2,27263.97852,2,45
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lon,BKK 10210 Thailand,LineString,75.13093884,101.4868008,-79.72158,27263.97852,2,45
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lat,BKK 10210 Thailand,LineString,75.13093884,101.4868008,43.63724,27263.97852,2,45
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Bangpree Samutprakarn 10500 Thailand,LineString,73.35985495,86.50412004,100.7323,13427.9802,1,35
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Bangpree Samutprakarn 10500 Thailand,LineString,73.35985495,86.50412004,13.61172,13427.9802,1,35
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Bangpree Samutprakarn 10500 Thailand,LineString,73.35985495,86.50412004,1,13427.9802,1,35
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Bangpree Samutprakarn 10500 Thailand,LineString,73.35985495,86.50412004,-73.55552,13427.9802,1,35
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Bangpree Samutprakarn 10500 Thailand,LineString,73.35985495,86.50412004,45.53734,13427.9802,1,35
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lon,Bangkok Bangkok/Thailand 10120 Thailand,LineString,75.02734162,101.2410461,100.524,13655.27144,1,29
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lat,Bangkok Bangkok/Thailand 10120 Thailand,LineString,75.02734162,101.2410461,13.69493,13655.27144,1,29
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Number of Records,Bangkok Bangkok/Thailand 10120 Thailand,LineString,75.02734162,101.2410461,1,13655.27144,1,29
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lon,Bangkok Bangkok/Thailand 10120 Thailand,LineString,75.02734162,101.2410461,-79.72158,13655.27144,1,29
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lat,Bangkok Bangkok/Thailand 10120 Thailand,LineString,75.02734162,101.2410461,43.63724,13655.27144,1,29
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lon,bangkok bangkok 10700 Thailand,LineString,75.06881716,101.0654744,100.479,13646.16514,1,25
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lat,bangkok bangkok 10700 Thailand,LineString,75.06881716,101.0654744,13.77688,13646.16514,1,25
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Number of Records,bangkok bangkok 10700 Thailand,LineString,75.06881716,101.0654744,1,13646.16514,1,25
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lon,bangkok bangkok 10700 Thailand,LineString,75.06881716,101.0654744,-79.72158,13646.16514,1,25
+Mississauga ON L5W1V9 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lat,bangkok bangkok 10700 Thailand,LineString,75.06881716,101.0654744,43.63724,13646.16514,1,25
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Bangkok Bangkok 10310 Thailand,LineString,73.40332191,85.98627064,100.5859,26819.0046,2,60
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Bangkok Bangkok 10310 Thailand,LineString,73.40332191,85.98627064,13.76657,26819.0046,2,60
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Bangkok Bangkok 10310 Thailand,LineString,73.40332191,85.98627064,2,26819.0046,2,60
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Bangkok Bangkok 10310 Thailand,LineString,73.40332191,85.98627064,-73.55552,26819.0046,2,60
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Bangkok Bangkok 10310 Thailand,LineString,73.40332191,85.98627064,45.53734,26819.0046,2,60
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lon,Bangkok Bangkok 10310 Thailand,LineString,75.1187216,101.3384915,100.5859,27319.38666,2,200
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lat,Bangkok Bangkok 10310 Thailand,LineString,75.1187216,101.3384915,13.76657,27319.38666,2,200
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Number of Records,Bangkok Bangkok 10310 Thailand,LineString,75.1187216,101.3384915,2,27319.38666,2,200
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lon,Bangkok Bangkok 10310 Thailand,LineString,75.1187216,101.3384915,-79.66968,27319.38666,2,200
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lat,Bangkok Bangkok 10310 Thailand,LineString,75.1187216,101.3384915,43.52584,27319.38666,2,200
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,BANGKOK (Office)10160 NAKHONPATHOM(Hatchery) 73120 Thailand,LineString,73.3770944,85.71190999,100.5022,13410.14512,1,30
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,BANGKOK (Office)10160 NAKHONPATHOM(Hatchery) 73120 Thailand,LineString,73.3770944,85.71190999,13.75396,13410.14512,1,30
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,BANGKOK (Office)10160 NAKHONPATHOM(Hatchery) 73120 Thailand,LineString,73.3770944,85.71190999,1,13410.14512,1,30
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,BANGKOK (Office)10160 NAKHONPATHOM(Hatchery) 73120 Thailand,LineString,73.3770944,85.71190999,-73.55552,13410.14512,1,30
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,BANGKOK (Office)10160 NAKHONPATHOM(Hatchery) 73120 Thailand,LineString,73.3770944,85.71190999,45.53734,13410.14512,1,30
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,BANGKOK (Office)10160 NAKHONPATHOM(Hatchery) 73120 Thailand,LineString,75.2227896,101.5757022,100.5022,13685.98897,1,30
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,BANGKOK (Office)10160 NAKHONPATHOM(Hatchery) 73120 Thailand,LineString,75.2227896,101.5757022,13.75396,13685.98897,1,30
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,BANGKOK (Office)10160 NAKHONPATHOM(Hatchery) 73120 Thailand,LineString,75.2227896,101.5757022,1,13685.98897,1,30
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,BANGKOK (Office)10160 NAKHONPATHOM(Hatchery) 73120 Thailand,LineString,75.2227896,101.5757022,-79.85716,13685.98897,1,30
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,BANGKOK (Office)10160 NAKHONPATHOM(Hatchery) 73120 Thailand,LineString,75.2227896,101.5757022,43.30176,13685.98897,1,30
+holland landing ON l9n1e8 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Sell.Lon,Bangkok 12120 Thailand,LineString,74.99469401,101.0989998,100.6647,13558.74672,1,20
+holland landing ON l9n1e8 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Sell.Lat,Bangkok 12120 Thailand,LineString,74.99469401,101.0989998,14.09502,13558.74672,1,20
+holland landing ON l9n1e8 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Number of Records,Bangkok 12120 Thailand,LineString,74.99469401,101.0989998,1,13558.74672,1,20
+holland landing ON l9n1e8 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Buy.Lon,Bangkok 12120 Thailand,LineString,74.99469401,101.0989998,-79.48761,13558.74672,1,20
+holland landing ON l9n1e8 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Buy.Lat,Bangkok 12120 Thailand,LineString,74.99469401,101.0989998,44.10452,13558.74672,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lon,Bangkok 12120 Thailand,LineString,75.38965162,102.2325319,100.6647,13647.90636,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lat,Bangkok 12120 Thailand,LineString,75.38965162,102.2325319,14.09502,13647.90636,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Number of Records,Bangkok 12120 Thailand,LineString,75.38965162,102.2325319,1,13647.90636,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lon,Bangkok 12120 Thailand,LineString,75.38965162,102.2325319,-79.85716,13647.90636,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lat,Bangkok 12120 Thailand,LineString,75.38965162,102.2325319,43.30176,13647.90636,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lon,Bangkok 10510 Thailand,LineString,75.26032071,102.4952249,100.7323,13676.20941,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Sell.Lat,Bangkok 10510 Thailand,LineString,75.26032071,102.4952249,13.84021,13676.20941,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Number of Records,Bangkok 10510 Thailand,LineString,75.26032071,102.4952249,1,13676.20941,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lon,Bangkok 10510 Thailand,LineString,75.26032071,102.4952249,-79.85716,13676.20941,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Crowntail (Betta splendens)",Betta (Betta splendens),Buy.Lat,Bangkok 10510 Thailand,LineString,75.26032071,102.4952249,43.30176,13676.20941,1,20
+Burlington ON L7T 0A1 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lon,bangkok 10240 Thailand,LineString,75.22316444,102.2685756,100.676,13684.8936,1,40
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,bangkok 10240 Thailand,LineString,75.22316444,102.2685756,100.676,13684.8936,1,35
+Burlington ON L7T 0A1 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Sell.Lat,bangkok 10240 Thailand,LineString,75.22316444,102.2685756,13.76266,13684.8936,1,40
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,bangkok 10240 Thailand,LineString,75.22316444,102.2685756,13.76266,13684.8936,1,35
+Burlington ON L7T 0A1 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Number of Records,bangkok 10240 Thailand,LineString,75.22316444,102.2685756,1,13684.8936,1,40
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,bangkok 10240 Thailand,LineString,75.22316444,102.2685756,1,13684.8936,1,35
+Burlington ON L7T 0A1 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lon,bangkok 10240 Thailand,LineString,75.22316444,102.2685756,-79.85716,13684.8936,1,40
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,bangkok 10240 Thailand,LineString,75.22316444,102.2685756,-79.85716,13684.8936,1,35
+Burlington ON L7T 0A1 Canada,"Betta, Plakat (Betta splendens)",Betta (Betta splendens),Buy.Lat,bangkok 10240 Thailand,LineString,75.22316444,102.2685756,43.30176,13684.8936,1,40
+Burlington ON L7T 0A1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,bangkok 10240 Thailand,LineString,75.22316444,102.2685756,43.30176,13684.8936,1,35
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lon,Bangkok 10220 Thailand,LineString,73.48487115,86.14761808,100.6432,53579.82108,4,105.01
+Montreal QC H2K 2S1 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Sell.Lon,Bangkok 10220 Thailand,LineString,73.48487115,86.14761808,100.6432,13394.95527,1,25
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Sell.Lat,Bangkok 10220 Thailand,LineString,73.48487115,86.14761808,13.9023,53579.82108,4,105.01
+Montreal QC H2K 2S1 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Sell.Lat,Bangkok 10220 Thailand,LineString,73.48487115,86.14761808,13.9023,13394.95527,1,25
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Number of Records,Bangkok 10220 Thailand,LineString,73.48487115,86.14761808,4,53579.82108,4,105.01
+Montreal QC H2K 2S1 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Number of Records,Bangkok 10220 Thailand,LineString,73.48487115,86.14761808,1,13394.95527,1,25
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lon,Bangkok 10220 Thailand,LineString,73.48487115,86.14761808,-73.55552,53579.82108,4,105.01
+Montreal QC H2K 2S1 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Buy.Lon,Bangkok 10220 Thailand,LineString,73.48487115,86.14761808,-73.55552,13394.95527,1,25
+Montreal QC H2K 2S1 Canada,"Betta, Halfmoon (Betta splendens)",Betta (Betta splendens),Buy.Lat,Bangkok 10220 Thailand,LineString,73.48487115,86.14761808,45.53734,53579.82108,4,105.01
+Montreal QC H2K 2S1 Canada,"Betta, Double tail (Betta splendens)",Betta (Betta splendens),Buy.Lat,Bangkok 10220 Thailand,LineString,73.48487115,86.14761808,45.53734,13394.95527,1,25
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lon,Arlington TX 76001 United States,LineString,38.41085125,-89.08601511,-97.18494,1948.018782,2,126
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Sell.Lat,Arlington TX 76001 United States,LineString,38.41085125,-89.08601511,32.6462,1948.018782,2,126
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Number of Records,Arlington TX 76001 United States,LineString,38.41085125,-89.08601511,1,1948.018782,2,126
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lon,Arlington TX 76001 United States,LineString,38.41085125,-89.08601511,-79.66968,1948.018782,2,126
+Mississauga ON L5K 1Z5 Canada,"Betta, wild (Betta splendens)",Betta (Betta splendens),Buy.Lat,Arlington TX 76001 United States,LineString,38.41085125,-89.08601511,43.52584,1948.018782,2,126
