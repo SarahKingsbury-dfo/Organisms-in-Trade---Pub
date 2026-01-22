@@ -1,0 +1,75 @@
+"","Scientific Name","Sp. Good Match?","Gn. Good Match?","scientific_name","Keyword","dist"
+"1","Aulophorus ","NA","NA","Unknown","Hitchhiker",0.588744588744589
+"2","Procambarus virginalis","Y","Y","Procambarus virginalis","Crustacean",0
+"3","Procambarus alleni","Y","Y","Procambarus alleni","Crustacean",0
+"4","Cambarellus patzcuarensis","Y","Y","Cambarellus patzcuarensis","Crustacean",0
+"5","Procambarus clarkii","Y","Y","Procambarus clarkii","Crustacean",0
+"6","Carassius auratus","Y","Y","Carassius auratus","Fish",0
+"7","Cyprinus carpio","Y","Y","Cyprinus carpio","Fish",0
+"8","Pimephales promelas","Y","Y","Pimephales promelas","Fish",0
+"9","Poecilia ","I","Y","Poecilia latipinna","Fish",0.166666666666667
+"10","Poecilia reticulata","Y","Y","Poecilia reticulata","Fish",0
+"11","Cobinitinae","I","I","Misgurnus anguillicaudatus","Fish",0.519036519036519
+"12","Paramisgurnus dabryanus","N","N","Misgurnus anguillicaudatus","Fish",0.37548773690078
+"13","Paramisgurnus ","N","N","Misgurnus anguillicaudatus","Fish",0.467032967032967
+"14","Botia ","I","Y","Botia almorhae","Fish",0.19047619047619
+"15","Vittina natalensis","N","Y","Vittina coromandeliana","Mollusc",0.228282828282828
+"16","Radix rubiginosa","N","N","Physella acuta","Mollusc",0.571428571428572
+"17","Pomacea diffusa (bridgesii)","Y","Y","Pomacea diffusa (bridgesii)","Mollusc",0
+"18","Brotia herculea","N","Y","Brotia iravadica","Mollusc",0.269444444444445
+"19","Brotia herculea","Y","Y","Brotia herculea","Mollusc",0
+"20","Neritina violaceum (Neripteron violaceum)","Y","Y","Neritina violaceum (Neripteron violaceum)","Mollusc",0
+"21","Pomacea ","N","Y","Pomacea paludosa","Mollusc",0.166666666666667
+"22","Filopaludina martensi","Y","Y","Filopaludina martensi","Mollusc",0
+"23","Marisa cornuarietis","Y","Y","Marisa cornuarietis","Mollusc",0
+"24","Radix rubiginosa","N","N","Lymnaea stagnalis","Mollusc",0.502626050420168
+"25","Planorbella duryi","Y","*Y","Planorbella duryi","Mollusc",0
+"26","Planorbella duryi","Y","Y","Planorbella duryi","Mollusc",0
+"27","Neritina ","I","Y","Neritina iris","Mollusc",0.102564102564103
+"28","Planorbella duryi","N","N","Planorbarius corneus","Mollusc",0.286928104575163
+"29","Physella acuta","Y","Y","Physella acuta","Mollusc",0
+"30","Clithon ","I
+(possible novel sequence)","Y","Clithon faba","Mollusc",0.111111111111111
+"31","Radix ","N","N","Lymnaea stagnalis","Mollusc",0.516339869281046
+"32","Planorbella duryi","N","N","Vittina coromandeliana","Mollusc",0.469073083778966
+"33","Melanoides tuberculata","Y","Y","Melanoides tuberculata","Mollusc",0
+"34","Clithon sowerbianum","N","N","Tylomelania sp.","Mollusc",0.49437134502924
+"35","Tarebia granifera","N","N","Clithon sowerbianum","Mollusc",0.549461890019166
+"36","Bacopa monnierioides","N","N","Lysimachia nummularia","Plant",0.474603174603175
+"37","Leptochilus pteropus","Y","Y","Leptochilus pteropus","Plant",0
+"38","Aquarius ","I","Y","Echinodorus cordifolius (Aquarius cordifolius)","Plant",0.539855072463768
+"39","Cryptocoryne crispatula","N","N","Helanthium bolivianum","Plant",0.541522889348976
+"40","Bacopa monnieri","N","N","Hemianthus glomeratus (Micranthemum glomeratum)","Plant",0.510874704491726
+"41","Cabomba caroliniana","Y","Y","Cabomba caroliniana","Plant",0
+"42","Cryptocoryne ","I
+(possible novel sequence)","Y","Cryptocoryne undulata","Plant",0.126984126984127
+"43","Cryptocoryne ","N","N","Alternanthera reineckii","Plant",0.509197324414716
+"44","Anubias barteri","Y","Y","Anubias barteri","Plant",0
+"45","Ectropothecium ","I","Y","Taxiphyllum barbieri (Ectropothecium barbieri)","Plant",0.391304347826087
+"46","Ludwigia palustris","N","N","Alternanthera reineckii","Plant",0.527576489533011
+"47","Anubias heterophylla","N","N","Spathiphyllum cannifolium","Plant",0.443333333333333
+"48","Bacopa monnieri","N","N","Elatine hydropiper","Plant",0.465740740740741
+"49","Echinodorus ","N","N","Aponogeton distachyos","Plant",0.48015873015873
+"50","Pistia stratiotes","Y","Y","Pistia stratiotes","Plant",0
+"51","Phyllanthus fluitans","Y","Y","Phyllanthus fluitans","Plant",0
+"52","Spirodela punctata","N","N","Lemna minuta","Plant",0.421296296296296
+"53","Crinum album","N","N","Aponogeton longiplumulous","Plant",0.461111111111111
+"54","Limnobium laevigatum (Hydrocharis laevigata)","Y","Y","Limnobium laevigatum (Hydrocharis laevigata)","Plant",0
+"55","Salvinia minima","N","Y","Salvinia auriculata","Plant",0.259542796384902
+"56","Ceratophyllum demersum","N","N","Cabomba caroliniana","Plant",0.580656185919344
+"57","Hygrophila ","I
+(possible novel sequence)","Y","Hygrophila pinnatifida","Plant",0.166666666666667
+"58","Dracaena sanderiana","N","Y","Dracaena fragrans","Plant",0.194161875276426
+"59","Rotala rotundifolia","N","Y","Rotala indica","Plant",0.190114709851552
+"60","Eleocharis acicularis","Y","Y","Eleocharis acicularis","Plant",0
+"61","Lilaeopsis ","N","N","Juncus repens","Plant",0.553613053613054
+"62","Dracaena sanderiana","N","Y","Dracaena fragrans (var)","Plant",0.230561912026443
+"63","Hydrilla verticillata","N","N","Alisma plantago-aquatica","Plant",0.505952380952381
+"64","Bacopa monnierioides","N","N","Elatine hydropiper","Plant",0.415993265993266
+"65","Asparagaceae","I","I","Chlorophytum comosum","Plant",0.644444444444444
+"66","Eleocharis ","N","Y","Eleocharis acicularis","Plant",0.158730158730159
+"67","Alternanthera ","I
+(possible novel sequence)","Y","Alternanthera reineckii","Plant",0.130434782608696
+"68","Ceratophyllum demersum","N","Y","Ceratophyllum submersum","Plant",0.115447957839262
+"69","Egeria (Elodea) densa","Y","Y","Egeria (Elodea) densa","Plant",0
+"70","Vallisneria ","I","Y","Vallisneria spiralis","Plant",0.133333333333333

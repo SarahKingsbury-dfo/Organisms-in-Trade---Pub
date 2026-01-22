@@ -7,21 +7,31 @@ library(ggforce)
 library (taxize)
 library (stringr)
 library(RColorBrewer)
+library(stringdist)
 library (tidyverse)
 
+
+#species that were catalogued visually-offered for sale online or observed instore
 Catalogued<-read_excel("data/SS5-Species Catalogue.xlsx")%>%
   mutate(Keyword=gsub("Crustcean", "Crustacean", Keyword, fixed=T)) #fixing a typo
+
+#species genetically IDed
 ABL<-read_excel('data/SS3-Species Genetic Analysis.xlsx')%>%
+  rename("Keyword"="Specimen Type")%>%
   mutate(Keyword=gsub("Crustcean", "Crustacean", Keyword, fixed=T)) #fixing a typo
+
+#species that were morphologically IDed
 Morph_ID<-read_excel('data/SS2-Species Morphologic Assessments.xlsx')%>%
   mutate(Keyword=gsub("Crustcean", "Crustacean", Keyword, fixed=T)) #fixing a typo
 
+#bind together catalogued and morphologically IDed lists
 Allen<-Catalogued%>%
   mutate(ID='NA')%>%
   rename("scientific_name"='likely_scientific_name')%>%
   select("Keyword", "scientific_name", 'ID',  "instore_scientific_name", "instore_common_name", 'day', 'month')%>%
   rbind(Morph_ID%>% select("Keyword", "scientific_name", 'ID',  "instore_scientific_name", "instore_common_name", 'day', 'month'))
 
+#summarize the number of species
 sum_allen<-Allen%>%
   filter(!scientific_name %in% c('N/a', 'Unknown', 'Unlisted', 'Corydoras sp. CW010', 'NA', "Various Species", "Variable", 'Unclear'))%>%
   mutate(scientific_name=gsub('sp.', "", scientific_name, fixed=T), #multiple entries that give the genus but also the genus with sp. or spp.
@@ -29,6 +39,7 @@ sum_allen<-Allen%>%
          morph=case_when(!ID == 'NA'~'Yes',
                          ID== 'NA'~'No'))%>%
   group_by(Keyword, morph)%>%
+  filter(!scientific_name == 'NA')%>%
   distinct(scientific_name)%>%
   summarise(n=n())
 
@@ -42,10 +53,18 @@ N_sources_allen<-Catalogued%>%
 
 costs<-Catalogued%>%
   select(likely_scientific_name, instore_price_CAD, Keyword)%>%
-  mutate(instore_price_CAD=as.numeric(instore_price_CAD))
+  mutate(instore_price_CAD=as.numeric(instore_price_CAD))%>%
+  filter (!instore_price_CAD %in% c("Unlisted, N/a"))%>%
+  filter (instore_price_CAD <200)#remove outliers that are greater than this value
 
 ggplot(costs, aes(x=Keyword, instore_price_CAD))+
-  geom_point()
+  geom_count(aes(col = Keyword, size=after_stat(n)), position = 'jitter')+
+  scale_color_discrete(palette = 'viridis', guide='none')+
+  labs(y="Listed price per species ($ CDN)", x='Taxon', size="Number of species")+
+  theme_bw()+
+  coord_flip()
+
+ggsave('outputdata/price_per_species.png')
 
 #Comparisons of Allen and ABL list with MAR FW AIS watchlist
 watchlist_risk<-read_excel("data/SS8-RLRA Assessed List_revised_17Mar2025.xlsx", sheet = 2)
@@ -60,10 +79,10 @@ watchlist_OIT_allen<-Allen%>%
   mutate(`Visual ID`="x")
 
 watchlist_OIT_ABL<-ABL%>%
-  left_join(watchlist_risk, by=c(`BLAST species result(s)`='species_latin'))%>%
-  filter(`BLAST species result(s)` %in% c(watchlist_risk$species_latin))%>%
-  select(`BLAST species result(s)`, species_common, Family, `Global environmental risk`)%>%
-  rename('Scientific Name'=`BLAST species result(s)`,
+  left_join(watchlist_risk, by=c(`Genetic Scientific Name`='species_latin'))%>%
+  filter(`Genetic Scientific Name` %in% c(watchlist_risk$species_latin))%>%
+  select(`Genetic Scientific Name`, species_common, Family, `Global environmental risk`)%>%
+  rename('Scientific Name'=`Genetic Scientific Name`,
          'Common Name'='species_common')%>%
   distinct()%>%
   mutate(`Genetic ID`="x")
@@ -84,10 +103,11 @@ Allen_names<-Allen%>%
   distinct(scientific_name )
 
 ABL_names<-ABL%>%
-  rename('Scientific Name'=`BLAST species result(s)`, 
-         'Good Match?'='seq ID match scientific name? (column N)',
-         'likely_scientific_name'= "scientific_name")%>%
-  select('Scientific Name', 'Good Match?', 'BLAST Notes', 'likely_scientific_name')%>%
+  rename('Scientific Name'=`Genetic Scientific Name`, 
+         'Sp. Good Match?'='Morphogical ID match Genetic ID: Species-level',
+         'Gn. Good Match?'='Morphogical ID match Genetic ID: Genus-level',
+         'scientific_name'= "Morphological Scientific Name")%>%
+  select('Scientific Name', 'Sp. Good Match?','Gn. Good Match?', 'scientific_name', 'Keyword')%>%
   mutate(`Scientific Name`=gsub('sp.', "", `Scientific Name`, fixed=T), #multiple entries that give the genus but also the genus with sp. or spp.
          `Scientific Name`=gsub('spp.', "", `Scientific Name`, fixed=T))%>%
   distinct()
@@ -98,20 +118,20 @@ ABL_only<-ABL_names%>%
   filter(!`Scientific Name` %in% Allen_names$scientific_name)
 
 MisID<-ABL_names%>%
-  filter(`Good Match?`=="N")%>%
   rowwise()%>%
-  mutate(dist=adist(x=likely_scientific_name, y=`Scientific Name`, ignore.case = T))
+  mutate(dist=stringdist(scientific_name, `Scientific Name`, method='jw')) #calculate the Jaro distance between species names to determine threshold for genus to species match
 
 MisID_names<-MisID%>%
   distinct(`Scientific Name`)
 
-write.csv(MisID, "outputdata/Misidentified_sp_11Dec2025.csv")
+write.csv(MisID, "outputdata/Misidentified_sp_19Jan2026.csv")
+
 #data summaries
-name_given<-Allen%>%
+name_given<-Morph_ID%>% #compare difference between instore species names and morphologically assessed names
   na.omit(instore_scientific_name)%>% #remove NAs
   filter(!(instore_scientific_name %in% c("N/a", "Unclear", "Unlisted", "Various Species", "Variable")))%>% #remove when the store had not assigned a name
   rowwise()%>%
-  mutate(dist=adist(x=scientific_name, y=instore_scientific_name, ignore.case = T))%>% 
+  mutate(dist=stringdist(scientific_name, instore_scientific_name, method='jw'))%>% 
   as.data.frame()%>%
   arrange(dist)
 
@@ -126,12 +146,28 @@ ggplot(name_correctness, aes(x=Keyword, y=n))+
 
 ggplot(name_given, aes(x=Keyword, y=dist))+
   geom_boxplot(fill='orchid3')+
-  geom_jitter(colour='black', size=0.4, alpha=0.9)+
+  geom_jitter(colour='black', size=1, alpha=0.9)+
   labs(x='Taxon', y='Distance Between Names')+
   theme_bw()
 
 ggsave("outputdata/box_n_whisker_petstorename_Allenname.png", width=8, height=8, unit='in')
 
+ggplot(MisID %>% filter(!Keyword == 'Hitchhiker'), aes(x=Keyword, y=dist))+
+  geom_boxplot(fill='orchid3')+
+  geom_jitter(colour='black', size=1, alpha=0.9)+
+  labs(x='Taxon', y='Distance Between Names')+
+  theme_bw()
+
+ggsave("outputdata/box_n_whisker_morphID vs geneID.png", width=8, height=8, unit='in')
+
+#compare across all IDing exercises
+MisID_all<-MisID%>% 
+  filter(`Gn. Good Match?`=='N')%>% #determine what sp were morphologically misIDed
+  left_join(name_given, by="scientific_name")%>%
+  filter(!instore_scientific_name == 'NA') #compared to instore IDs
+
+
+#####inter list comparisons
 #Now compare Acadia U species list with Brinklow et al. 2021 OIT species list and Kingsbury et al. 2025 watchlist
 brinklow<-read_xlsx("data/Brinklow_etal_2021_SpeciesList.xlsx")
 
@@ -190,7 +226,7 @@ sticky_pets_allen<-Allen%>%
   select(ScientificName, Count)
 
 sticky_pets_ABL<- ABL%>%
-  rename("ScientificName"="BLAST species result(s)")%>%
+  rename("ScientificName"="Genetic Scientific Name")%>%
   filter(Keyword %in% c("Plant", "Mollusc", "Hitchhiker"))%>% #removed comparisons with fish and amphibians
   select (ScientificName)%>%
   distinct(ScientificName)%>% #only count each sp once
@@ -228,7 +264,8 @@ Olden_allen<-Allen_names%>%
   left_join(Olden, by=c("scientific_name"="species"))%>% #We will only be matching species with full names from Olden's list
   filter(!Buyerloc == 'NA')%>% #remove any joins that did not match between both lists
   group_by(scientific_name)%>%
-  summarise(n=n())
+  summarise(n=n())%>%
+  filter(!scientific_name == 'NA')
 
 Olden_ABL<-ABL_names%>% 
   select("Scientific Name")%>% #matching only between species names
@@ -240,7 +277,7 @@ Olden_ABL<-ABL_names%>%
   summarise(n=n())
 
 #Appendix 6 list from Mandrak et al. (2013): https://waves-vagues.dfo-mpo.gc.ca/Library/361243.pdf
-Mandrak<-read_excel('data/Mandrake.xlsx')%>%
+Mandrak<-read_excel('data/Mandrak.xlsx')%>%
   select("Scientific name", "Aquarium Trade Volume (#)")%>%
   filter(`Aquarium Trade Volume (#)` >=1)%>% #some species may have been considered but did not have import records
   na.omit() #some species simply had an NA
@@ -248,8 +285,8 @@ Mandrak<-read_excel('data/Mandrake.xlsx')%>%
 Mandrak_allen<-Allen_names%>% 
   select(scientific_name)%>% #matching only between species names
   distinct(scientific_name)%>% #only count each species one time
-  left_join(Mandrak, by=c("scientific_name"="Scientific name"))%>% #We will only be matching species with full names from Olden's list
-  mutate(Count=ifelse(is.na(`Aquarium Trade Volume (#)`), 0, `Aquarium Trade Volume (#)`))%>%
+  left_join(Mandrak, by=c("scientific_name"="Scientific name"))%>% 
+  mutate(Count=ifelse(is.na(`Aquarium Trade Volume (#)`), 0, `Aquarium Trade Volume (#)`))%>% #only include species that are imported for aquariums
   select(scientific_name, Count)
 
 MAndrak_ABL<-ABL_names%>% 
@@ -266,13 +303,13 @@ Mandrak_match<-rbind(Mandrak_allen, MAndrak_ABL)
 ggplot(Mandrak_allen, aes(x=Count))+
   #geom_freqpoly(stat='bin')
   geom_histogram(bins=30, col='black', fill='grey')+
-  geom_histogram(data=MAndrake_ABL, aes(x=Count), bins=30, col='black', fill='lightblue')+
+  geom_histogram(data=MAndrak_ABL, aes(x=Count), bins=30, col='black', fill='lightblue')+
   ggbreak::scale_x_break(breaks=c(55000,4571500 ))+
   labs(y="# species from Allen list", x="# of import records (Mandrake et al. 2013)")+
   theme_bw()+
   facet_zoom(ylim=c(0, 50))
 
-ggsave("outputdata/histogram of Allen list vs. import occurrence from MandrakeList.png")
+ggsave("outputdata/histogram of Allen list vs. import occurrence from MandrakeList.png") #Unfortunately, plot is unuseful b/c too many species w/variety of # import records
 
 ###Watchlist Comparisons
 
@@ -281,7 +318,7 @@ ggsave("outputdata/histogram of Allen list vs. import occurrence from MandrakeLi
 match_h_risk<-Allen_names%>%
   left_join(watchlist_risk, by=c('scientific_name'='species_latin'))%>%
   filter(scientific_name %in% c(watchlist_risk$species_latin))%>%
-  select(scientific_name, n, `Global environmental risk`)%>%
+  select(scientific_name, `Global environmental risk`)%>%
   distinct()%>%
   rename("species"="scientific_name")%>%
   mutate(source="Allen")
@@ -289,7 +326,7 @@ match_h_risk<-Allen_names%>%
 brinklow_watchlist<-freq%>%
   left_join(watchlist_risk, by=c('Updated_Standardized_SpSciName'='species_latin'))%>%
   filter(Updated_Standardized_SpSciName %in% c(watchlist_risk$species_latin))%>%
-  select(Updated_Standardized_SpSciName, n, `Global environmental risk`)%>%
+  select(Updated_Standardized_SpSciName, `Global environmental risk`)%>%
   distinct()%>%
   rename("species"="Updated_Standardized_SpSciName")%>%
   mutate(source="Brinklow")
@@ -297,55 +334,55 @@ brinklow_watchlist<-freq%>%
 ABL_watchlist<-ABL_names%>%
   left_join(watchlist_risk, by=c("Scientific Name"='species_latin'))%>%
   filter(`Scientific Name` %in% c(watchlist_risk$species_latin))%>%
-  select(`Scientific Name`, n, `Global environmental risk`)%>%
+  select(`Scientific Name`, `Global environmental risk`)%>%
   distinct()%>%
   rename("species"="Scientific Name")%>%
   mutate(source="ABL")%>%
   filter(!species %in% match_h_risk$species)#remove species already covered by the Allen match
 
-match_s_w<-watchlist_risk%>%
-  left_join(Skelton, by=c("species_latin"="ScientificName"))%>%
-  select(species_latin, `Global environmental risk`, Count)%>%
-  filter(!Count == 'NA')%>%
+match_s_w<-Skelton%>%
+  left_join(watchlist_risk, by=c("ScientificName"="species_latin"))%>%
+  select(ScientificName, `Global environmental risk`)%>%
   mutate(source="Skelton")%>%
-  rename("n"= "Count",
-         "species"="species_latin")
+  rename("species"="ScientificName")%>%
+  filter(!`Global environmental risk` =='NA')
 
-Olden_watchlist<-watchlist_risk%>%
-  left_join(Olden, by=c("species_latin"="species"))%>%
+Olden_watchlist<-Olden%>%
+  left_join(watchlist_risk, by=c("species"="species_latin"))%>%
   filter(!Buyerloc == 'NA')%>%#remove any joins that did not match between both lists
-  group_by(species_latin, `Global environmental risk`)%>%
-  summarise(n=n())%>%
+  group_by(species, `Global environmental risk`)%>%
   mutate(source="Olden")%>%
-  rename("species"="species_latin")
+  select(species, `Global environmental risk`, source)%>%
+  filter(!`Global environmental risk` =='NA') #focus only on species from the Olden list that are also watchlist species
 
-Mandrak_watchlist<-watchlist_risk%>%
-  left_join(Mandrak, by=c("species_latin"="Scientific name"))%>% 
+Mandrak_watchlist<-Mandrak%>%
+  left_join(watchlist_risk, by=c("Scientific name"="species_latin"))%>% 
   filter(!`Aquarium Trade Volume (#)`=='NA')%>%
-  group_by(species_latin, `Global environmental risk`, `Aquarium Trade Volume (#)`)%>%
-  summarise(n=`Aquarium Trade Volume (#)`)%>%
-  select(-`Aquarium Trade Volume (#)`)%>%
+  group_by(`Scientific name`, `Global environmental risk`)%>%
   mutate(source="Mandrak")%>%
-  rename("species"="species_latin")
+  rename("species"="Scientific name")%>%
+  select(species, `Global environmental risk`, source)%>%
+  filter(!`Global environmental risk` =='NA')
   
-combined_OIT_watchlist<-rbind(match_h_risk, brinklow_watchlist, ABL_watchlist, Olden_watchlist, match_s_w, Mandrak_watchlist)
+combined_OIT_watchlist<-rbind(match_h_risk, brinklow_watchlist, ABL_watchlist, Olden_watchlist, match_s_w, Mandrak_watchlist)%>%
+  distinct()
 
-ggplot(combined_OIT_watchlist, aes(x=species, y=`Global environmental risk`, size= n, col=source))+
-  geom_point(alpha=0.8, position = "jitter")+
-  scale_size(range=c(1.5, 10), name="Frequency")+
-  scale_color_manual(values=c(  "#0072B2",  # Blue
-                                "#E69F00",  # Orange
-                                "#009E73",  # Green/Teal
-                                "#D55E00",  # Vermillion
-                                "#CC79A7",   # Pink/Purple
-                                'purple'
+ggplot(combined_OIT_watchlist, aes(x=species, y=`Global environmental risk`, col=source, shape=source))+
+  geom_point(alpha=1, position = "jitter", size=3)+
+  scale_color_manual(values=c(  
+    "#313695",
+    "#74ADD1",
+    "grey",
+    "#FEE090",
+    "#FDAE61",
+    "#D73027"
                                 )) +
   labs(x="Species Name", y="Species Invasion Risk Score")+
-  scale_x_discrete(guide = guide_axis(angle = 45))+
   scale_y_continuous(breaks=c(2,4,6,8,10,12))+
   theme(panel.grid.major = element_line(linetype = "dashed", color = "grey", size = 0.5),
         panel.grid.minor = element_blank(),
-        panel.background = element_rect(fill = "white", colour = "black"))
+        panel.background = element_rect(fill = "white", colour = "black"))+
+  coord_flip()
 
 
 ggsave("outputdata/watchlist_sp_imports.png", width=9, height = 9, unit='in')
@@ -402,7 +439,7 @@ Allen_record<-Allen%>%
   filter(imported_or_purchased == "Y")
 
 ABL_record<-ABL%>%
-  rename("species"="BLAST species result(s)")%>%
+  rename("species"="Genetic Scientific Name")%>%
   select (species)%>%
   distinct(species)%>%
   mutate(imported_or_purchased=case_when(species %in% brinklow$Updated_Standardized_SpSciName ~ "Y",
@@ -439,6 +476,12 @@ combined_import<-rbind(sticky_pets_allen%>%
     rename('scientific_name'='Scientific Name'))%>%
   mutate(n=as.numeric(n))%>%
   filter(!scientific_name=='NA')
+
+check_import<-combined_import%>% 
+  select(-source)%>%
+  distinct(scientific_name)%>% 
+  group_by(scientific_name)%>%
+  summarise(n=sum(n))
 
 #comparison of lists: which lists had the greatest number of zeros (i.e. no import/purchase record for Allen list)
 ggplot(combined_import, 
